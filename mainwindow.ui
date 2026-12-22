@@ -1063,68 +1063,8 @@ QLabel.notice { color: #55515a; font-size: 13px; }
         </property>
        </spacer>
       </item>
-     </layout></widget><widget class="QWidget" name="pageMahasiswa"><property name="styleSheet">
-   <string notr="true">QWidget#isiHalaman { background: #f6f3f8; }
-QWidget { font-family: "Segoe UI"; color: #2b2130; }
-QLabel { background: transparent; font-size:11px; }
-QFrame[role="header"] { background: white; border: none; border-bottom: 3px solid #8a2a8a; }
-QFrame[role="panel"] { background: white; border: 1px solid #e6dcea; border-radius: 12px; }
-QFrame[role="stat"] { background: white; border: 1px solid #e6dcea; border-left: 4px solid #8a2a8a; border-radius: 10px; }
-QLabel[role="userName"] { font-size:13px; font-weight: bold; }
-QLabel[role="muted"] { font-size:11px; color: #75697b; }
-QLabel[role="angka"] { font-size:22px; font-weight: bold; color: #8a2a8a; }
-QLabel[role="judulBesar"] { font-size:16px; font-weight: bold; }
-QLabel[role="judul"] { font-size:13px; font-weight: bold; color: #8a2a8a; }
-QLabel[role="nama"] { font-size:14px; font-weight: bold; }
-QLabel[role="sub"] { font-size:12px; font-weight: bold; color: #8a2a8a; border-bottom: 1px solid #e6dcea; }
-QLabel[role="field"] { font-size:10px; color: #65596b; }
-QLineEdit, QComboBox { background: white; border: 1px solid #cdbfd3; border-radius: 6px; padding: 0px 5px; font-size:11px; }
-QLineEdit:focus, QComboBox:focus { border: 2px solid #8a2a8a; }
-QPushButton { border-radius: 8px; font-size:11px; font-weight: bold; }
-QPushButton[role="primer"] { background: #8a2a8a; color: white; border: none; }
-QPushButton[role="primer"]:hover { background: #a03ba0; }
-QPushButton[role="sekunder"] { background: white; color: #8a2a8a; border: 1px solid #8a2a8a; }
-QPushButton[role="sekunder"]:hover { background: #f5eaf5; }
-QPushButton[role="bahaya"] { background: white; color: #b3261e; border: 1px solid #b3261e; }
-QPushButton[role="bahaya"]:hover { background: #fdecea; }
-QTableWidget { background: white; alternate-background-color: #faf7fb; border: 1px solid #e6dcea; font-size:11px; selection-background-color: #ead3ea; selection-color: #2b2130; }
-QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border-bottom: 2px solid #8a2a8a; padding: 4px; font-size:11px; font-weight: bold; }</string>
-  </property><layout class="QVBoxLayout" name="layoutpageMahasiswa"><property name="leftMargin"><number>0</number></property><property name="topMargin"><number>0</number></property><property name="rightMargin"><number>0</number></property><property name="bottomMargin"><number>0</number></property><item><widget class="QScrollArea" name="scrollpageMahasiswa"><property name="widgetResizable"><bool>true</bool></property><property name="frameShape"><enum>QFrame::NoFrame</enum></property><widget class="QWidget" name="pageMahasiswaContent"><property name="minimumSize"><size><width>1020</width><height>734</height></size></property><widget class="QFrame" name="barHeader">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>0</y>
-          <width>1079</width>
-          <height>60</height>
-         </rect>
-        </property>
-        <property name="role" stdset="0">
-         <string>header</string>
-        </property>
-       </widget><widget class="QLabel" name="lblLogo">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>6</y>
-          <width>341</width>
-          <height>48</height>
-         </rect>
-        </property>
-        <property name="pixmap">
-         <pixmap>logo.png</pixmap>
-        </property>
-        <property name="scaledContents">
-         <bool>true</bool>
-        </property>
-       </widget><widget class="QLabel" name="lblHeaderNama">
-        <property name="geometry">
-         <rect>
-          <x>751</x>
-          <y>10</y>
-          <width>209</width>
-          <height>22</height>
-         </rect>
-        </property>
+     </layout></widget><widget class="QWidget" name="pageMahasiswa"><property name="styleSheet"><string>QWidget#pageMahasiswa, QWidget#pageMahasiswaContent { background: #f6f3f8; } QFrame#panelDaftar, QFrame#panelMahasiswa, QFrame#statMahasiswaTotal, QFrame#statMahasiswaAktif, QFrame#statMahasiswaCuti, QFrame#statMahasiswaLulus { background: white; border: 1px solid #e6dcea; border-radius: 12px; } QLabel { background: transparent; } QPushButton { min-height: 28px; } QLineEdit, QComboBox { min-height: 26px; } QTableWidget { min-height: 180px; }</string></property><layout class="QVBoxLayout" name="layoutpageMahasiswa"><property name="leftMargin"><number>0</number></property><property name="rightMargin"><number>0</number></property><property name="topMargin"><number>0</number></property><property name="bottomMargin"><number>0</number></property><item><widget class="QScrollArea" name="scrollpageMahasiswa"><property name="widgetResizable"><bool>true</bool></property><property name="frameShape"><enum>QFrame::NoFrame</enum></property><widget class="QWidget" name="pageMahasiswaContent"><layout class="QVBoxLayout" name="mahasiswaContentLayout"><item><layout class="QHBoxLayout" name="mahasiswaHeaderLayout"><item><widget class="QLabel" name="judulHalamanMahasiswa"><property name="text"><string>Data Mahasiswa</string></property><property name="styleSheet"><string>font-size: 28px; font-weight: bold; color: #25232b;</string></property></widget></item><item><widget class="QLabel" name="lblHeaderNama">
+        
         <property name="text">
          <string>Admin</string>
         </property>
@@ -1134,15 +1074,8 @@ QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border
         <property name="role" stdset="0">
          <string>userName</string>
         </property>
-       </widget><widget class="QLabel" name="lblHeaderNim">
-        <property name="geometry">
-         <rect>
-          <x>751</x>
-          <y>32</y>
-          <width>209</width>
-          <height>18</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QLabel" name="lblHeaderNim">
+        
         <property name="text">
          <string>Administrator</string>
         </property>
@@ -1152,237 +1085,85 @@ QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border
         <property name="role" stdset="0">
          <string>muted</string>
         </property>
-       </widget><widget class="QLabel" name="lblAvatar">
-        <property name="geometry">
-         <rect>
-          <x>968</x>
-          <y>12</y>
-          <width>36</width>
-          <height>36</height>
-         </rect>
-        </property>
-        <property name="pixmap">
-         <pixmap>avatar.png</pixmap>
-        </property>
-        <property name="scaledContents">
-         <bool>true</bool>
-        </property>
-       </widget><widget class="QFrame" name="cardTotal">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>68</y>
-          <width>257</width>
-          <height>54</height>
-         </rect>
-        </property>
-        <property name="role" stdset="0">
-         <string>stat</string>
-        </property>
-       </widget><widget class="QLabel" name="lblCardTotal">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>72</y>
-          <width>202</width>
-          <height>16</height>
-         </rect>
-        </property>
+       </widget></item></layout></item><item><layout class="QHBoxLayout" name="mahasiswaStatsLayout"><item><widget class="QFrame" name="statMahasiswaTotal"><layout class="QVBoxLayout" name="statLayoutTotal"><item><widget class="QLabel" name="lblCardTotal">
+        
         <property name="text">
          <string>Total mahasiswa</string>
         </property>
         <property name="role" stdset="0">
          <string>muted</string>
         </property>
-       </widget><widget class="QLabel" name="valTotal">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>89</y>
-          <width>202</width>
-          <height>31</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QLabel" name="valTotal">
+        
         <property name="text">
          <string>5</string>
         </property>
         <property name="role" stdset="0">
          <string>angka</string>
         </property>
-       </widget><widget class="QFrame" name="cardAktif">
-        <property name="geometry">
-         <rect>
-          <x>213</x>
-          <y>68</y>
-          <width>257</width>
-          <height>54</height>
-         </rect>
-        </property>
-        <property name="role" stdset="0">
-         <string>stat</string>
-        </property>
-       </widget><widget class="QLabel" name="lblCardAktif">
-        <property name="geometry">
-         <rect>
-          <x>232</x>
-          <y>72</y>
-          <width>202</width>
-          <height>16</height>
-         </rect>
-        </property>
+       </widget></item></layout></widget></item><item><widget class="QFrame" name="statMahasiswaAktif"><layout class="QVBoxLayout" name="statLayoutAktif"><item><widget class="QLabel" name="lblCardAktif">
+        
         <property name="text">
          <string>Aktif</string>
         </property>
         <property name="role" stdset="0">
          <string>muted</string>
         </property>
-       </widget><widget class="QLabel" name="valAktif">
-        <property name="geometry">
-         <rect>
-          <x>232</x>
-          <y>89</y>
-          <width>202</width>
-          <height>31</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QLabel" name="valAktif">
+        
         <property name="text">
          <string>3</string>
         </property>
         <property name="role" stdset="0">
          <string>angka</string>
         </property>
-       </widget><widget class="QFrame" name="cardCuti">
-        <property name="geometry">
-         <rect>
-          <x>482</x>
-          <y>68</y>
-          <width>257</width>
-          <height>54</height>
-         </rect>
-        </property>
-        <property name="role" stdset="0">
-         <string>stat</string>
-        </property>
-       </widget><widget class="QLabel" name="lblCardCuti">
-        <property name="geometry">
-         <rect>
-          <x>501</x>
-          <y>72</y>
-          <width>202</width>
-          <height>16</height>
-         </rect>
-        </property>
+       </widget></item></layout></widget></item><item><widget class="QFrame" name="statMahasiswaCuti"><layout class="QVBoxLayout" name="statLayoutCuti"><item><widget class="QLabel" name="lblCardCuti">
+        
         <property name="text">
          <string>Cuti</string>
         </property>
         <property name="role" stdset="0">
          <string>muted</string>
         </property>
-       </widget><widget class="QLabel" name="valCuti">
-        <property name="geometry">
-         <rect>
-          <x>501</x>
-          <y>89</y>
-          <width>202</width>
-          <height>31</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QLabel" name="valCuti">
+        
         <property name="text">
          <string>1</string>
         </property>
         <property name="role" stdset="0">
          <string>angka</string>
         </property>
-       </widget><widget class="QFrame" name="cardLulus">
-        <property name="geometry">
-         <rect>
-          <x>750</x>
-          <y>68</y>
-          <width>257</width>
-          <height>54</height>
-         </rect>
-        </property>
-        <property name="role" stdset="0">
-         <string>stat</string>
-        </property>
-       </widget><widget class="QLabel" name="lblCardLulus">
-        <property name="geometry">
-         <rect>
-          <x>771</x>
-          <y>72</y>
-          <width>202</width>
-          <height>16</height>
-         </rect>
-        </property>
+       </widget></item></layout></widget></item><item><widget class="QFrame" name="statMahasiswaLulus"><layout class="QVBoxLayout" name="statLayoutLulus"><item><widget class="QLabel" name="lblCardLulus">
+        
         <property name="text">
          <string>Lulus</string>
         </property>
         <property name="role" stdset="0">
          <string>muted</string>
         </property>
-       </widget><widget class="QLabel" name="valLulus">
-        <property name="geometry">
-         <rect>
-          <x>771</x>
-          <y>89</y>
-          <width>202</width>
-          <height>31</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QLabel" name="valLulus">
+        
         <property name="text">
          <string>1</string>
         </property>
         <property name="role" stdset="0">
          <string>angka</string>
         </property>
-       </widget><widget class="QFrame" name="panelDaftar">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>128</y>
-          <width>1065</width>
-          <height>192</height>
-         </rect>
-        </property>
-        <property name="role" stdset="0">
-         <string>panel</string>
-        </property>
-       </widget><widget class="QLabel" name="lblJudulDaftar">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>134</y>
-          <width>202</width>
-          <height>26</height>
-         </rect>
-        </property>
+       </widget></item></layout></widget></item></layout></item><item><widget class="QFrame" name="panelDaftar"><layout class="QVBoxLayout" name="mahasiswaDaftarLayout"><item><widget class="QLabel" name="lblJudulDaftar">
+        
         <property name="text">
          <string>Daftar mahasiswa</string>
         </property>
         <property name="role" stdset="0">
          <string>judul</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtCari">
-        <property name="geometry">
-         <rect>
-          <x>326</x>
-          <y>136</y>
-          <width>243</width>
-          <height>24</height>
-         </rect>
-        </property>
+       </widget></item><item><layout class="QHBoxLayout" name="mahasiswaFilterLayout"><item><widget class="QLineEdit" name="txtCari">
+        
         <property name="placeholderText">
          <string>Cari nama atau NIM</string>
         </property>
-       </widget><widget class="QComboBox" name="cmbFilterProdi">
-        <property name="geometry">
-         <rect>
-          <x>577</x>
-          <y>136</y>
-          <width>121</width>
-          <height>24</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QComboBox" name="cmbFilterProdi">
+        
         <item>
          <property name="text">
           <string>Semua Prodi</string>
@@ -1398,15 +1179,8 @@ QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border
           <string>Sistem Informasi</string>
          </property>
         </item>
-       </widget><widget class="QComboBox" name="cmbFilterStatus">
-        <property name="geometry">
-         <rect>
-          <x>706</x>
-          <y>136</y>
-          <width>101</width>
-          <height>24</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QComboBox" name="cmbFilterStatus">
+        
         <item>
          <property name="text">
           <string>Semua Status</string>
@@ -1427,15 +1201,8 @@ QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border
           <string>Lulus</string>
          </property>
         </item>
-       </widget><widget class="QPushButton" name="btnTambah">
-        <property name="geometry">
-         <rect>
-          <x>818</x>
-          <y>134</y>
-          <width>67</width>
-          <height>28</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QPushButton" name="btnTambah">
+        
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
@@ -1445,15 +1212,8 @@ QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border
         <property name="role" stdset="0">
          <string>primer</string>
         </property>
-       </widget><widget class="QPushButton" name="btnEdit">
-        <property name="geometry">
-         <rect>
-          <x>892</x>
-          <y>134</y>
-          <width>47</width>
-          <height>28</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QPushButton" name="btnEdit">
+        
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
@@ -1463,15 +1223,8 @@ QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border
         <property name="role" stdset="0">
          <string>sekunder</string>
         </property>
-       </widget><widget class="QPushButton" name="btnHapus">
-        <property name="geometry">
-         <rect>
-          <x>946</x>
-          <y>134</y>
-          <width>47</width>
-          <height>28</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QPushButton" name="btnHapus">
+        
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
@@ -1481,15 +1234,8 @@ QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border
         <property name="role" stdset="0">
          <string>bahaya</string>
         </property>
-       </widget><widget class="QTableWidget" name="tblMahasiswa">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>166</y>
-          <width>1045</width>
-          <height>148</height>
-         </rect>
-        </property>
+       </widget></item></layout></item><item><widget class="QTableWidget" name="tblMahasiswa">
+        
         <property name="focusPolicy">
          <enum>Qt::StrongFocus</enum>
         </property>
@@ -1762,72 +1508,16 @@ QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border
           <string>Aktif</string>
          </property>
         </item>
-       </widget><widget class="QLabel" name="lblJudulEdit">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>326</y>
-          <width>337</width>
-          <height>22</height>
-         </rect>
-        </property>
+       </widget></item></layout></widget></item><item><widget class="QFrame" name="panelMahasiswa"><layout class="QVBoxLayout" name="mahasiswaFormLayout"><item><widget class="QLabel" name="lblJudulEdit">
+        
         <property name="text">
          <string>Edit data mahasiswa</string>
         </property>
         <property name="role" stdset="0">
          <string>judulBesar</string>
         </property>
-       </widget><widget class="QFrame" name="panelFoto">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>352</y>
-          <width>189</width>
-          <height>324</height>
-         </rect>
-        </property>
-        <property name="role" stdset="0">
-         <string>panel</string>
-        </property>
-       </widget><widget class="QLabel" name="lblJudulFoto">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>358</y>
-          <width>162</width>
-          <height>20</height>
-         </rect>
-        </property>
-        <property name="styleSheet">
-         <string notr="true">color: rgb(79, 23, 135);</string>
-        </property>
-        <property name="text">
-         <string>Foto</string>
-        </property>
-        <property name="role" stdset="0">
-         <string>judul</string>
-        </property>
-       </widget><widget class="QFrame" name="panelMahasiswa">
-        <property name="geometry">
-         <rect>
-          <x>152</x>
-          <y>352</y>
-          <width>469</width>
-          <height>324</height>
-         </rect>
-        </property>
-        <property name="role" stdset="0">
-         <string>panel</string>
-        </property>
-       </widget><widget class="QLabel" name="lblJudulMahasiswa">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>358</y>
-          <width>442</width>
-          <height>20</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QLabel" name="lblJudulMahasiswa">
+        
         <property name="styleSheet">
          <string notr="true">color: rgb(79, 23, 135);</string>
         </property>
@@ -1837,131 +1527,27 @@ QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border
         <property name="role" stdset="0">
          <string>judul</string>
         </property>
-       </widget><widget class="QFrame" name="panelAyah">
-        <property name="geometry">
-         <rect>
-          <x>643</x>
-          <y>352</y>
-          <width>331</width>
-          <height>324</height>
-         </rect>
-        </property>
-        <property name="role" stdset="0">
-         <string>panel</string>
-        </property>
-        <widget class="QLineEdit" name="txtNamaIbu_2">
-         <property name="geometry">
-          <rect>
-           <x>27</x>
-           <y>155</y>
-           <width>277</width>
-           <height>22</height>
-          </rect>
-         </property>
-        </widget>
-        <widget class="QLabel" name="lblJudulIbu_2">
-         <property name="geometry">
-          <rect>
-           <x>20</x>
-           <y>118</y>
-           <width>255</width>
-           <height>20</height>
-          </rect>
-         </property>
-         <property name="styleSheet">
-          <string notr="true">color: rgb(79, 23, 135);</string>
-         </property>
-         <property name="text">
-          <string>Data ibu</string>
-         </property>
-         <property name="role" stdset="0">
-          <string>judul</string>
-         </property>
-        </widget>
-        <widget class="QLineEdit" name="txtHpIbu_2">
-         <property name="geometry">
-          <rect>
-           <x>27</x>
-           <y>193</y>
-           <width>277</width>
-           <height>22</height>
-          </rect>
-         </property>
-        </widget>
-        <widget class="QLabel" name="label_txtNamaIbu_2">
-         <property name="geometry">
-          <rect>
-           <x>27</x>
-           <y>142</y>
-           <width>255</width>
-           <height>13</height>
-          </rect>
-         </property>
-         <property name="text">
-          <string>Nama</string>
-         </property>
-         <property name="role" stdset="0">
-          <string>field</string>
-         </property>
-        </widget>
-        <widget class="QLabel" name="label_txtHpIbu_2">
-         <property name="geometry">
-          <rect>
-           <x>27</x>
-           <y>180</y>
-           <width>255</width>
-           <height>13</height>
-          </rect>
-         </property>
-         <property name="text">
-          <string>No. HP</string>
-         </property>
-         <property name="role" stdset="0">
-          <string>field</string>
-         </property>
-        </widget>
-       </widget><widget class="QLabel" name="lblJudulAyah">
-        <property name="geometry">
-         <rect>
-          <x>663</x>
-          <y>358</y>
-          <width>255</width>
-          <height>20</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QLabel" name="lblJudulFoto">
+        
         <property name="styleSheet">
          <string notr="true">color: rgb(79, 23, 135);</string>
         </property>
         <property name="text">
-         <string>Data ayah</string>
+         <string>Foto</string>
         </property>
         <property name="role" stdset="0">
          <string>judul</string>
         </property>
-       </widget><widget class="QLabel" name="lblFoto">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>392</y>
-          <width>176</width>
-          <height>130</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QLabel" name="lblFoto">
+        
         <property name="pixmap">
          <pixmap>../OneDrive/Pictures/user-icon-on-transparent-background-free-png.webp</pixmap>
         </property>
         <property name="scaledContents">
          <bool>true</bool>
         </property>
-       </widget><widget class="QLabel" name="lblNamaFoto">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>530</y>
-          <width>162</width>
-          <height>22</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QLabel" name="lblNamaFoto">
+        
         <property name="styleSheet">
          <string notr="true">color: #1C0533;</string>
         </property>
@@ -1974,15 +1560,8 @@ QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border
         <property name="role" stdset="0">
          <string>nama</string>
         </property>
-       </widget><widget class="QLabel" name="lblNimFoto">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>552</y>
-          <width>162</width>
-          <height>18</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QLabel" name="lblNimFoto">
+        
         <property name="text">
          <string>NIM</string>
         </property>
@@ -1992,15 +1571,8 @@ QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border
         <property name="role" stdset="0">
          <string>muted</string>
         </property>
-       </widget><widget class="QPushButton" name="btnGantiFoto">
-        <property name="geometry">
-         <rect>
-          <x>0</x>
-          <y>582</y>
-          <width>94</width>
-          <height>28</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QPushButton" name="btnGantiFoto">
+        
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
@@ -2029,78 +1601,58 @@ QPushButton:pressed {
         <property name="role" stdset="0">
          <string>sekunder</string>
         </property>
-       </widget><widget class="QLabel" name="label_txtNama">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>382</y>
-          <width>291</width>
-          <height>13</height>
-         </rect>
+       </widget></item><item><widget class="QLabel" name="labelAlamat">
+        
+        <property name="styleSheet">
+         <string notr="true">color: rgb(99, 101, 210);</string>
         </property>
+        <property name="text">
+         <string>Alamat</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>sub</string>
+        </property>
+       </widget></item><item><widget class="QLabel" name="lblJudulAyah">
+        
+        <property name="styleSheet">
+         <string notr="true">color: rgb(79, 23, 135);</string>
+        </property>
+        <property name="text">
+         <string>Data ayah</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>judul</string>
+        </property>
+       </widget></item><item><layout class="QGridLayout" name="mahasiswaFieldsLayout"><item row="0" column="0"><widget class="QLabel" name="label_txtNama">
+        
         <property name="text">
          <string>Nama lengkap</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtNama">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>395</y>
-          <width>291</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_txtNim">
-        <property name="geometry">
-         <rect>
-          <x>468</x>
-          <y>382</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="0" column="1"><widget class="QLineEdit" name="txtNama">
+        
+       </widget></item><item row="1" column="0"><widget class="QLabel" name="label_txtNim">
+        
         <property name="text">
          <string>NIM</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtNim">
-        <property name="geometry">
-         <rect>
-          <x>468</x>
-          <y>395</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_cmbProdi">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>420</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="1" column="1"><widget class="QLineEdit" name="txtNim">
+        
+       </widget></item><item row="2" column="0"><widget class="QLabel" name="label_cmbProdi">
+        
         <property name="text">
          <string>Program studi</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QComboBox" name="cmbProdi">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>433</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
+       </widget></item><item row="2" column="1"><widget class="QComboBox" name="cmbProdi">
+        
         <item>
          <property name="text">
           <string>- Pilih -</string>
@@ -2116,54 +1668,26 @@ QPushButton:pressed {
           <string>Sistem Informasi</string>
          </property>
         </item>
-       </widget><widget class="QLabel" name="label_txtAngkatan">
-        <property name="geometry">
-         <rect>
-          <x>317</x>
-          <y>420</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="3" column="0"><widget class="QLabel" name="label_txtAngkatan">
+        
         <property name="text">
          <string>Angkatan</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtAngkatan">
-        <property name="geometry">
-         <rect>
-          <x>317</x>
-          <y>433</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_cmbStatus">
-        <property name="geometry">
-         <rect>
-          <x>468</x>
-          <y>420</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="3" column="1"><widget class="QLineEdit" name="txtAngkatan">
+        
+       </widget></item><item row="4" column="0"><widget class="QLabel" name="label_cmbStatus">
+        
         <property name="text">
          <string>Status</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QComboBox" name="cmbStatus">
-        <property name="geometry">
-         <rect>
-          <x>468</x>
-          <y>433</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
+       </widget></item><item row="4" column="1"><widget class="QComboBox" name="cmbStatus">
+        
         <item>
          <property name="text">
           <string>- Pilih -</string>
@@ -2184,54 +1708,26 @@ QPushButton:pressed {
           <string>Lulus</string>
          </property>
         </item>
-       </widget><widget class="QLabel" name="label_txtTtl">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>458</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="5" column="0"><widget class="QLabel" name="label_txtTtl">
+        
         <property name="text">
          <string>Tempat, tanggal lahir</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtTtl">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>471</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_cmbJk">
-        <property name="geometry">
-         <rect>
-          <x>317</x>
-          <y>458</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="5" column="1"><widget class="QLineEdit" name="txtTtl">
+        
+       </widget></item><item row="6" column="0"><widget class="QLabel" name="label_cmbJk">
+        
         <property name="text">
          <string>Jenis kelamin</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QComboBox" name="cmbJk">
-        <property name="geometry">
-         <rect>
-          <x>317</x>
-          <y>471</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
+       </widget></item><item row="6" column="1"><widget class="QComboBox" name="cmbJk">
+        
         <item>
          <property name="text">
           <string>- Pilih -</string>
@@ -2247,30 +1743,16 @@ QPushButton:pressed {
           <string>Perempuan</string>
          </property>
         </item>
-       </widget><widget class="QLabel" name="label_cmbAgama">
-        <property name="geometry">
-         <rect>
-          <x>468</x>
-          <y>458</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="7" column="0"><widget class="QLabel" name="label_cmbAgama">
+        
         <property name="text">
          <string>Agama</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QComboBox" name="cmbAgama">
-        <property name="geometry">
-         <rect>
-          <x>468</x>
-          <y>471</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
+       </widget></item><item row="7" column="1"><widget class="QComboBox" name="cmbAgama">
+        
         <item>
          <property name="text">
           <string>- Pilih -</string>
@@ -2306,297 +1788,138 @@ QPushButton:pressed {
           <string>Konghucu</string>
          </property>
         </item>
-       </widget><widget class="QLabel" name="label_txtHp">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>496</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="8" column="0"><widget class="QLabel" name="label_txtHp">
+        
         <property name="text">
          <string>No. HP</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtHp">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>509</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_txtEmail">
-        <property name="geometry">
-         <rect>
-          <x>317</x>
-          <y>496</y>
-          <width>291</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="8" column="1"><widget class="QLineEdit" name="txtHp">
+        
+       </widget></item><item row="9" column="0"><widget class="QLabel" name="label_txtEmail">
+        
         <property name="text">
          <string>Email</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtEmail">
-        <property name="geometry">
-         <rect>
-          <x>317</x>
-          <y>509</y>
-          <width>291</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="labelAlamat">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>535</y>
-          <width>442</width>
-          <height>19</height>
-         </rect>
-        </property>
-        <property name="styleSheet">
-         <string notr="true">color: rgb(99, 101, 210);</string>
-        </property>
-        <property name="text">
-         <string>Alamat</string>
-        </property>
-        <property name="role" stdset="0">
-         <string>sub</string>
-        </property>
-       </widget><widget class="QLabel" name="label_txtDesa">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>556</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="9" column="1"><widget class="QLineEdit" name="txtEmail">
+        
+       </widget></item><item row="10" column="0"><widget class="QLabel" name="label_txtDesa">
+        
         <property name="text">
          <string>Desa</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtDesa">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>569</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_txtRtRw">
-        <property name="geometry">
-         <rect>
-          <x>317</x>
-          <y>556</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="10" column="1"><widget class="QLineEdit" name="txtDesa">
+        
+       </widget></item><item row="11" column="0"><widget class="QLabel" name="label_txtRtRw">
+        
         <property name="text">
          <string>RT/RW</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtRtRw">
-        <property name="geometry">
-         <rect>
-          <x>317</x>
-          <y>569</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_txtKodePos">
-        <property name="geometry">
-         <rect>
-          <x>468</x>
-          <y>556</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="11" column="1"><widget class="QLineEdit" name="txtRtRw">
+        
+       </widget></item><item row="12" column="0"><widget class="QLabel" name="label_txtKodePos">
+        
         <property name="text">
          <string>Kode pos</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtKodePos">
-        <property name="geometry">
-         <rect>
-          <x>468</x>
-          <y>569</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_txtKel">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>594</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="12" column="1"><widget class="QLineEdit" name="txtKodePos">
+        
+       </widget></item><item row="13" column="0"><widget class="QLabel" name="label_txtKel">
+        
         <property name="text">
          <string>Kelurahan</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtKel">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>607</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_txtKec">
-        <property name="geometry">
-         <rect>
-          <x>317</x>
-          <y>594</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="13" column="1"><widget class="QLineEdit" name="txtKel">
+        
+       </widget></item><item row="14" column="0"><widget class="QLabel" name="label_txtKec">
+        
         <property name="text">
          <string>Kecamatan</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtKec">
-        <property name="geometry">
-         <rect>
-          <x>317</x>
-          <y>607</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_txtKab">
-        <property name="geometry">
-         <rect>
-          <x>468</x>
-          <y>594</y>
-          <width>140</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="14" column="1"><widget class="QLineEdit" name="txtKec">
+        
+       </widget></item><item row="15" column="0"><widget class="QLabel" name="label_txtKab">
+        
         <property name="text">
          <string>Kabupaten</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtKab">
-        <property name="geometry">
-         <rect>
-          <x>468</x>
-          <y>607</y>
-          <width>140</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_txtProv">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>632</y>
-          <width>442</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="15" column="1"><widget class="QLineEdit" name="txtKab">
+        
+       </widget></item><item row="16" column="0"><widget class="QLabel" name="label_txtProv">
+        
         <property name="text">
          <string>Provinsi</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtProv">
-        <property name="geometry">
-         <rect>
-          <x>166</x>
-          <y>645</y>
-          <width>442</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_txtNamaAyah">
-        <property name="geometry">
-         <rect>
-          <x>670</x>
-          <y>382</y>
-          <width>255</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="16" column="1"><widget class="QLineEdit" name="txtProv">
+        
+       </widget></item><item row="17" column="0"><widget class="QLabel" name="label_txtNamaAyah">
+        
         <property name="text">
          <string>Nama</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtNamaAyah">
-        <property name="geometry">
-         <rect>
-          <x>670</x>
-          <y>395</y>
-          <width>277</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QLabel" name="label_txtHpAyah">
-        <property name="geometry">
-         <rect>
-          <x>670</x>
-          <y>420</y>
-          <width>255</width>
-          <height>13</height>
-         </rect>
-        </property>
+       </widget></item><item row="17" column="1"><widget class="QLineEdit" name="txtNamaAyah">
+        
+       </widget></item><item row="18" column="0"><widget class="QLabel" name="label_txtHpAyah">
+        
         <property name="text">
          <string>No. HP</string>
         </property>
         <property name="role" stdset="0">
          <string>field</string>
         </property>
-       </widget><widget class="QLineEdit" name="txtHpAyah">
-        <property name="geometry">
-         <rect>
-          <x>670</x>
-          <y>433</y>
-          <width>277</width>
-          <height>22</height>
-         </rect>
-        </property>
-       </widget><widget class="QPushButton" name="btnBatal">
-        <property name="geometry">
-         <rect>
-          <x>838</x>
-          <y>682</y>
-          <width>74</width>
-          <height>28</height>
-         </rect>
-        </property>
+       </widget></item><item row="18" column="1"><widget class="QLineEdit" name="txtHpAyah">
+        
+       </widget></item><item row="19" column="0"><widget class="QLabel" name="label_txtNamaIbu_2">
+         
+         <property name="text">
+          <string>Nama</string>
+         </property>
+         <property name="role" stdset="0">
+          <string>field</string>
+         </property>
+        </widget></item><item row="19" column="1"><widget class="QLineEdit" name="txtNamaIbu_2">
+         
+        </widget></item><item row="20" column="0"><widget class="QLabel" name="label_txtHpIbu_2">
+         
+         <property name="text">
+          <string>No. HP</string>
+         </property>
+         <property name="role" stdset="0">
+          <string>field</string>
+         </property>
+        </widget></item><item row="20" column="1"><widget class="QLineEdit" name="txtHpIbu_2">
+         
+        </widget></item></layout></item><item><layout class="QHBoxLayout" name="mahasiswaFormActions"><item><widget class="QPushButton" name="btnBatal">
+        
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
@@ -2606,15 +1929,8 @@ QPushButton:pressed {
         <property name="role" stdset="0">
          <string>sekunder</string>
         </property>
-       </widget><widget class="QPushButton" name="btnSimpan">
-        <property name="geometry">
-         <rect>
-          <x>920</x>
-          <y>682</y>
-          <width>86</width>
-          <height>28</height>
-         </rect>
-        </property>
+       </widget></item><item><widget class="QPushButton" name="btnSimpan">
+        
         <property name="cursor">
          <cursorShape>PointingHandCursor</cursorShape>
         </property>
@@ -2624,7 +1940,7 @@ QPushButton:pressed {
         <property name="role" stdset="0">
          <string>primer</string>
         </property>
-       </widget></widget></widget></item></layout></widget><widget class="QWidget" name="pageMataKuliah"><property name="styleSheet">
+       </widget></item></layout></item></layout></widget></item></layout></widget></widget></item></layout></widget><widget class="QWidget" name="pageMataKuliah"><property name="styleSheet">
       <string>#Akademik {background-color:#FFFFFF;border:none;border-radius:0px;}</string>
     </property><layout class="QVBoxLayout" name="layoutpageMataKuliah"><property name="leftMargin"><number>0</number></property><property name="topMargin"><number>0</number></property><property name="rightMargin"><number>0</number></property><property name="bottomMargin"><number>0</number></property><item><widget class="QScrollArea" name="scrollpageMataKuliah"><property name="widgetResizable"><bool>true</bool></property><property name="frameShape"><enum>QFrame::NoFrame</enum></property><widget class="QWidget" name="pageMataKuliahContent"><property name="minimumSize"><size><width>1020</width><height>912</height></size></property><widget class="QLabel" name="home">
       <property name="geometry">
