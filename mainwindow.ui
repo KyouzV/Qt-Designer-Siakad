@@ -6,8 +6,8 @@ QWidget { font-family: &quot;Segoe UI&quot;; color: #25232b; font-size: 13px; }
 QFrame#sidebar { background: #9825b5; border: none; }
 QLabel#brand { color: white; font-size: 34px; font-weight: 300; }
 QLabel#menuCaption { color: #f4dff9; font-size: 10px; font-weight: 700; }
-QPushButton#btnDashboard, QPushButton#btnMahasiswa, QPushButton#btnMataKuliah, QPushButton#btnKRS, QPushButton#btnLaporan { color: white; background: transparent; border: none; border-radius: 9px; text-align: left; padding: 10px 12px; font-size: 14px; font-weight: 600; }
-QPushButton#btnDashboard:checked, QPushButton#btnMahasiswa:checked, QPushButton#btnMataKuliah:checked, QPushButton#btnKRS:checked, QPushButton#btnLaporan:checked, QPushButton#btnDashboard:hover, QPushButton#btnMahasiswa:hover, QPushButton#btnMataKuliah:hover, QPushButton#btnKRS:hover, QPushButton#btnLaporan:hover { background: rgba(255,255,255,0.28); }
+QPushButton#btnDashboard, QPushButton#btnMahasiswa, QPushButton#btnMataKuliah, QPushButton#btnKRS, QPushButton#btnLaporan, QPushButton#btnProfil { color: white; background: transparent; border: none; border-radius: 9px; text-align: left; padding: 10px 12px; font-size: 14px; font-weight: 600; }
+QPushButton#btnProfil:checked, QPushButton#btnProfil:hover, QPushButton#btnDashboard:checked, QPushButton#btnMahasiswa:checked, QPushButton#btnMataKuliah:checked, QPushButton#btnKRS:checked, QPushButton#btnLaporan:checked, QPushButton#btnDashboard:hover, QPushButton#btnMahasiswa:hover, QPushButton#btnMataKuliah:hover, QPushButton#btnKRS:hover, QPushButton#btnLaporan:hover { background: rgba(255,255,255,0.28); }
 QLabel#crumb { color: #85818a; font-size: 11px; }
 QLabel#pageTitle { color: #17151a; font-size: 30px; font-weight: 400; }
 QFrame#banner { background: #9825b5; border: none; border-radius: 18px; }
@@ -101,21 +101,21 @@ QLabel.notice { color: #55515a; font-size: 13px; }
          <property name="text">
           <string>■  Data Mahasiswa</string>
          </property>
-        </widget>
+        <property name="checkable"><bool>true</bool></property></widget>
        </item>
        <item>
         <widget class="QPushButton" name="btnMataKuliah">
          <property name="text">
           <string>■  Data Mata Kuliah</string>
          </property>
-        </widget>
+        <property name="checkable"><bool>true</bool></property></widget>
        </item>
        <item>
         <widget class="QPushButton" name="btnKRS">
          <property name="text">
           <string>■  Pengisian KRS</string>
          </property>
-        </widget>
+        <property name="checkable"><bool>true</bool></property></widget>
        </item>
        <item>
         <widget class="QPushButton" name="btnLaporan">
@@ -128,9 +128,9 @@ QLabel.notice { color: #55515a; font-size: 13px; }
          <property name="text">
           <string>■  Pencarian Dan Laporan</string>
          </property>
-        </widget>
+        <property name="checkable"><bool>true</bool></property></widget>
        </item>
-       <item>
+       <item><widget class="QPushButton" name="btnProfil"><property name="text"><string>■  Profil Mahasiswa</string></property><property name="checkable"><bool>true</bool></property></widget></item><item>
         <spacer name="bottomSpacer">
          <property name="orientation">
           <enum>Qt::Vertical</enum>
