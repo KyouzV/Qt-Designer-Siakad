@@ -1,0 +1,2243 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1920</width>
+    <height>1290</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Admin - Data Mahasiswa</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#isiHalaman { background: #f6f3f8; }
+QWidget { font-family: "Segoe UI"; color: #2b2130; }
+QLabel { background: transparent; font-size: 13px; }
+QFrame[role="header"] { background: white; border: none; border-bottom: 3px solid #8a2a8a; }
+QFrame[role="panel"] { background: white; border: 1px solid #e6dcea; border-radius: 12px; }
+QFrame[role="stat"] { background: white; border: 1px solid #e6dcea; border-left: 6px solid #8a2a8a; border-radius: 10px; }
+QLabel[role="userName"] { font-size: 17px; font-weight: bold; }
+QLabel[role="muted"] { font-size: 13px; color: #75697b; }
+QLabel[role="angka"] { font-size: 30px; font-weight: bold; color: #8a2a8a; }
+QLabel[role="judulBesar"] { font-size: 22px; font-weight: bold; }
+QLabel[role="judul"] { font-size: 17px; font-weight: bold; color: #8a2a8a; }
+QLabel[role="nama"] { font-size: 18px; font-weight: bold; }
+QLabel[role="sub"] { font-size: 14px; font-weight: bold; color: #8a2a8a; border-bottom: 1px solid #e6dcea; }
+QLabel[role="field"] { font-size: 12px; color: #65596b; }
+QLineEdit, QComboBox { background: white; border: 1px solid #cdbfd3; border-radius: 6px; padding: 0px 8px; font-size: 13px; }
+QLineEdit:focus, QComboBox:focus { border: 2px solid #8a2a8a; }
+QPushButton { border-radius: 8px; font-size: 13px; font-weight: bold; }
+QPushButton[role="primer"] { background: #8a2a8a; color: white; border: none; }
+QPushButton[role="primer"]:hover { background: #a03ba0; }
+QPushButton[role="sekunder"] { background: white; color: #8a2a8a; border: 1px solid #8a2a8a; }
+QPushButton[role="sekunder"]:hover { background: #f5eaf5; }
+QPushButton[role="bahaya"] { background: white; color: #b3261e; border: 1px solid #b3261e; }
+QPushButton[role="bahaya"]:hover { background: #fdecea; }
+QTableWidget { background: white; alternate-background-color: #faf7fb; border: 1px solid #e6dcea; font-size: 13px; selection-background-color: #ead3ea; selection-color: #2b2130; }
+QHeaderView::section { background: #f1e6f2; color: #5c1a5c; border: none; border-bottom: 2px solid #8a2a8a; padding: 9px; font-size: 13px; font-weight: bold; }</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="layoutUtama">
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QScrollArea" name="scrollArea">
+      <property name="frameShape">
+       <enum>QFrame::NoFrame</enum>
+      </property>
+      <property name="widgetResizable">
+       <bool>false</bool>
+      </property>
+      <widget class="QWidget" name="isiHalaman">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>1900</width>
+         <height>1290</height>
+        </rect>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>1900</width>
+         <height>1290</height>
+        </size>
+       </property>
+       <widget class="QFrame" name="barHeader">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>0</y>
+          <width>1900</width>
+          <height>96</height>
+         </rect>
+        </property>
+        <property name="role" stdset="0">
+         <string>header</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblLogo">
+        <property name="geometry">
+         <rect>
+          <x>24</x>
+          <y>12</y>
+          <width>506</width>
+          <height>72</height>
+         </rect>
+        </property>
+        <property name="pixmap">
+         <pixmap>logo.png</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblHeaderNama">
+        <property name="geometry">
+         <rect>
+          <x>1500</x>
+          <y>24</y>
+          <width>310</width>
+          <height>26</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Admin</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>userName</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblHeaderNim">
+        <property name="geometry">
+         <rect>
+          <x>1500</x>
+          <y>50</y>
+          <width>310</width>
+          <height>22</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Administrator</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>muted</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignRight|Qt::AlignVCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblAvatar">
+        <property name="geometry">
+         <rect>
+          <x>1826</x>
+          <y>22</y>
+          <width>52</width>
+          <height>52</height>
+         </rect>
+        </property>
+        <property name="pixmap">
+         <pixmap>avatar.png</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QFrame" name="cardTotal">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>112</y>
+          <width>453</width>
+          <height>84</height>
+         </rect>
+        </property>
+        <property name="role" stdset="0">
+         <string>stat</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblCardTotal">
+        <property name="geometry">
+         <rect>
+          <x>44</x>
+          <y>122</y>
+          <width>300</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Total mahasiswa</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>muted</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="valTotal">
+        <property name="geometry">
+         <rect>
+          <x>44</x>
+          <y>142</y>
+          <width>300</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>5</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>angka</string>
+        </property>
+       </widget>
+       <widget class="QFrame" name="cardAktif">
+        <property name="geometry">
+         <rect>
+          <x>489</x>
+          <y>112</y>
+          <width>453</width>
+          <height>84</height>
+         </rect>
+        </property>
+        <property name="role" stdset="0">
+         <string>stat</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblCardAktif">
+        <property name="geometry">
+         <rect>
+          <x>513</x>
+          <y>122</y>
+          <width>300</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Aktif</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>muted</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="valAktif">
+        <property name="geometry">
+         <rect>
+          <x>513</x>
+          <y>142</y>
+          <width>300</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>3</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>angka</string>
+        </property>
+       </widget>
+       <widget class="QFrame" name="cardCuti">
+        <property name="geometry">
+         <rect>
+          <x>958</x>
+          <y>112</y>
+          <width>453</width>
+          <height>84</height>
+         </rect>
+        </property>
+        <property name="role" stdset="0">
+         <string>stat</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblCardCuti">
+        <property name="geometry">
+         <rect>
+          <x>982</x>
+          <y>122</y>
+          <width>300</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Cuti</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>muted</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="valCuti">
+        <property name="geometry">
+         <rect>
+          <x>982</x>
+          <y>142</y>
+          <width>300</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>1</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>angka</string>
+        </property>
+       </widget>
+       <widget class="QFrame" name="cardLulus">
+        <property name="geometry">
+         <rect>
+          <x>1427</x>
+          <y>112</y>
+          <width>453</width>
+          <height>84</height>
+         </rect>
+        </property>
+        <property name="role" stdset="0">
+         <string>stat</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblCardLulus">
+        <property name="geometry">
+         <rect>
+          <x>1451</x>
+          <y>122</y>
+          <width>300</width>
+          <height>20</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Lulus</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>muted</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="valLulus">
+        <property name="geometry">
+         <rect>
+          <x>1451</x>
+          <y>142</y>
+          <width>300</width>
+          <height>44</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>1</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>angka</string>
+        </property>
+       </widget>
+       <widget class="QFrame" name="panelDaftar">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>212</y>
+          <width>1860</width>
+          <height>360</height>
+         </rect>
+        </property>
+        <property name="role" stdset="0">
+         <string>panel</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblJudulDaftar">
+        <property name="geometry">
+         <rect>
+          <x>40</x>
+          <y>226</y>
+          <width>300</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Daftar mahasiswa</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>judul</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtCari">
+        <property name="geometry">
+         <rect>
+          <x>870</x>
+          <y>226</y>
+          <width>360</width>
+          <height>32</height>
+         </rect>
+        </property>
+        <property name="placeholderText">
+         <string>Cari nama atau NIM</string>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="cmbFilterProdi">
+        <property name="geometry">
+         <rect>
+          <x>1242</x>
+          <y>226</y>
+          <width>180</width>
+          <height>32</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>Semua Prodi</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Informatika</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Sistem Informasi</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QComboBox" name="cmbFilterStatus">
+        <property name="geometry">
+         <rect>
+          <x>1434</x>
+          <y>226</y>
+          <width>150</width>
+          <height>32</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>Semua Status</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Aktif</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Cuti</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Lulus</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QPushButton" name="btnTambah">
+        <property name="geometry">
+         <rect>
+          <x>1600</x>
+          <y>223</y>
+          <width>100</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>+ Tambah</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>primer</string>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="btnEdit">
+        <property name="geometry">
+         <rect>
+          <x>1710</x>
+          <y>223</y>
+          <width>70</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Edit</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>sekunder</string>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="btnHapus">
+        <property name="geometry">
+         <rect>
+          <x>1790</x>
+          <y>223</y>
+          <width>70</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Hapus</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>bahaya</string>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+       </widget>
+       <widget class="QTableWidget" name="tblMahasiswa">
+        <property name="geometry">
+         <rect>
+          <x>40</x>
+          <y>278</y>
+          <width>1820</width>
+          <height>276</height>
+         </rect>
+        </property>
+        <property name="selectionBehavior">
+         <enum>QAbstractItemView::SelectRows</enum>
+        </property>
+        <property name="selectionMode">
+         <enum>QAbstractItemView::SingleSelection</enum>
+        </property>
+        <property name="alternatingRowColors">
+         <bool>true</bool>
+        </property>
+        <attribute name="horizontalHeaderDefaultSectionSize">
+         <number>227</number>
+        </attribute>
+        <attribute name="horizontalHeaderStretchLastSection">
+         <bool>true</bool>
+        </attribute>
+        <attribute name="verticalHeaderVisible">
+         <bool>false</bool>
+        </attribute>
+        <attribute name="verticalHeaderDefaultSectionSize">
+         <number>38</number>
+        </attribute>
+        <row />
+        <row />
+        <row />
+        <row />
+        <row />
+        <column>
+         <property name="text">
+          <string>NIM</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Nama Lengkap</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Prodi</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Angkatan</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Jenis Kelamin</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>No. HP</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Email</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>Status</string>
+         </property>
+        </column>
+        <item row="0" column="0">
+         <property name="text">
+          <string>0000000001</string>
+         </property>
+        </item>
+        <item row="0" column="1">
+         <property name="text">
+          <string>Mahasiswa Contoh 1</string>
+         </property>
+        </item>
+        <item row="0" column="2">
+         <property name="text">
+          <string>Informatika</string>
+         </property>
+        </item>
+        <item row="0" column="3">
+         <property name="text">
+          <string>2023</string>
+         </property>
+        </item>
+        <item row="0" column="4">
+         <property name="text">
+          <string>Laki-laki</string>
+         </property>
+        </item>
+        <item row="0" column="5">
+         <property name="text">
+          <string>080000000001</string>
+         </property>
+        </item>
+        <item row="0" column="6">
+         <property name="text">
+          <string>contoh1@example.com</string>
+         </property>
+        </item>
+        <item row="0" column="7">
+         <property name="text">
+          <string>Aktif</string>
+         </property>
+        </item>
+        <item row="1" column="0">
+         <property name="text">
+          <string>0000000002</string>
+         </property>
+        </item>
+        <item row="1" column="1">
+         <property name="text">
+          <string>Mahasiswa Contoh 2</string>
+         </property>
+        </item>
+        <item row="1" column="2">
+         <property name="text">
+          <string>Sistem Informasi</string>
+         </property>
+        </item>
+        <item row="1" column="3">
+         <property name="text">
+          <string>2023</string>
+         </property>
+        </item>
+        <item row="1" column="4">
+         <property name="text">
+          <string>Perempuan</string>
+         </property>
+        </item>
+        <item row="1" column="5">
+         <property name="text">
+          <string>080000000002</string>
+         </property>
+        </item>
+        <item row="1" column="6">
+         <property name="text">
+          <string>contoh2@example.com</string>
+         </property>
+        </item>
+        <item row="1" column="7">
+         <property name="text">
+          <string>Aktif</string>
+         </property>
+        </item>
+        <item row="2" column="0">
+         <property name="text">
+          <string>0000000003</string>
+         </property>
+        </item>
+        <item row="2" column="1">
+         <property name="text">
+          <string>Mahasiswa Contoh 3</string>
+         </property>
+        </item>
+        <item row="2" column="2">
+         <property name="text">
+          <string>Informatika</string>
+         </property>
+        </item>
+        <item row="2" column="3">
+         <property name="text">
+          <string>2022</string>
+         </property>
+        </item>
+        <item row="2" column="4">
+         <property name="text">
+          <string>Perempuan</string>
+         </property>
+        </item>
+        <item row="2" column="5">
+         <property name="text">
+          <string>080000000003</string>
+         </property>
+        </item>
+        <item row="2" column="6">
+         <property name="text">
+          <string>contoh3@example.com</string>
+         </property>
+        </item>
+        <item row="2" column="7">
+         <property name="text">
+          <string>Cuti</string>
+         </property>
+        </item>
+        <item row="3" column="0">
+         <property name="text">
+          <string>0000000004</string>
+         </property>
+        </item>
+        <item row="3" column="1">
+         <property name="text">
+          <string>Mahasiswa Contoh 4</string>
+         </property>
+        </item>
+        <item row="3" column="2">
+         <property name="text">
+          <string>Sistem Informasi</string>
+         </property>
+        </item>
+        <item row="3" column="3">
+         <property name="text">
+          <string>2021</string>
+         </property>
+        </item>
+        <item row="3" column="4">
+         <property name="text">
+          <string>Laki-laki</string>
+         </property>
+        </item>
+        <item row="3" column="5">
+         <property name="text">
+          <string>080000000004</string>
+         </property>
+        </item>
+        <item row="3" column="6">
+         <property name="text">
+          <string>contoh4@example.com</string>
+         </property>
+        </item>
+        <item row="3" column="7">
+         <property name="text">
+          <string>Lulus</string>
+         </property>
+        </item>
+        <item row="4" column="0">
+         <property name="text">
+          <string>0000000005</string>
+         </property>
+        </item>
+        <item row="4" column="1">
+         <property name="text">
+          <string>Mahasiswa Contoh 5</string>
+         </property>
+        </item>
+        <item row="4" column="2">
+         <property name="text">
+          <string>Informatika</string>
+         </property>
+        </item>
+        <item row="4" column="3">
+         <property name="text">
+          <string>2024</string>
+         </property>
+        </item>
+        <item row="4" column="4">
+         <property name="text">
+          <string>Laki-laki</string>
+         </property>
+        </item>
+        <item row="4" column="5">
+         <property name="text">
+          <string>080000000005</string>
+         </property>
+        </item>
+        <item row="4" column="6">
+         <property name="text">
+          <string>contoh5@example.com</string>
+         </property>
+        </item>
+        <item row="4" column="7">
+         <property name="text">
+          <string>Aktif</string>
+         </property>
+        </item>
+        <property name="showGrid">
+         <bool>false</bool>
+        </property>
+        <property name="focusPolicy">
+         <enum>Qt::StrongFocus</enum>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblJudulEdit">
+        <property name="geometry">
+         <rect>
+          <x>24</x>
+          <y>588</y>
+          <width>500</width>
+          <height>32</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Edit data mahasiswa</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>judulBesar</string>
+        </property>
+       </widget>
+       <widget class="QFrame" name="panelFoto">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>632</y>
+          <width>280</width>
+          <height>584</height>
+         </rect>
+        </property>
+        <property name="role" stdset="0">
+         <string>panel</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblJudulFoto">
+        <property name="geometry">
+         <rect>
+          <x>40</x>
+          <y>646</y>
+          <width>240</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Foto</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>judul</string>
+        </property>
+       </widget>
+       <widget class="QFrame" name="panelMahasiswa">
+        <property name="geometry">
+         <rect>
+          <x>316</x>
+          <y>632</y>
+          <width>696</width>
+          <height>584</height>
+         </rect>
+        </property>
+        <property name="role" stdset="0">
+         <string>panel</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblJudulMahasiswa">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>646</y>
+          <width>656</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Data mahasiswa</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>judul</string>
+        </property>
+       </widget>
+       <widget class="QFrame" name="panelAyah">
+        <property name="geometry">
+         <rect>
+          <x>1028</x>
+          <y>632</y>
+          <width>418</width>
+          <height>584</height>
+         </rect>
+        </property>
+        <property name="role" stdset="0">
+         <string>panel</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblJudulAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>646</y>
+          <width>378</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Data ayah</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>judul</string>
+        </property>
+       </widget>
+       <widget class="QFrame" name="panelIbu">
+        <property name="geometry">
+         <rect>
+          <x>1462</x>
+          <y>632</y>
+          <width>418</width>
+          <height>584</height>
+         </rect>
+        </property>
+        <property name="role" stdset="0">
+         <string>panel</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblJudulIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>646</y>
+          <width>378</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Data ibu</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>judul</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblFoto">
+        <property name="geometry">
+         <rect>
+          <x>77</x>
+          <y>704</y>
+          <width>166</width>
+          <height>166</height>
+         </rect>
+        </property>
+        <property name="pixmap">
+         <pixmap>foto.png</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblNamaFoto">
+        <property name="geometry">
+         <rect>
+          <x>40</x>
+          <y>886</y>
+          <width>240</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Nama lengkap</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>nama</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QLabel" name="lblNimFoto">
+        <property name="geometry">
+         <rect>
+          <x>40</x>
+          <y>916</y>
+          <width>240</width>
+          <height>22</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>NIM</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>muted</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="btnGantiFoto">
+        <property name="geometry">
+         <rect>
+          <x>90</x>
+          <y>958</y>
+          <width>140</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Ganti foto</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>sekunder</string>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtNama">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>686</y>
+          <width>432</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Nama lengkap</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtNama">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>706</y>
+          <width>432</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtNim">
+        <property name="geometry">
+         <rect>
+          <x>784</x>
+          <y>686</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>NIM</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtNim">
+        <property name="geometry">
+         <rect>
+          <x>784</x>
+          <y>706</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_cmbProdi">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>744</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Program studi</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="cmbProdi">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>764</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>- Pilih -</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Informatika</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Sistem Informasi</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QLabel" name="label_txtAngkatan">
+        <property name="geometry">
+         <rect>
+          <x>560</x>
+          <y>744</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Angkatan</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtAngkatan">
+        <property name="geometry">
+         <rect>
+          <x>560</x>
+          <y>764</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_cmbStatus">
+        <property name="geometry">
+         <rect>
+          <x>784</x>
+          <y>744</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Status</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="cmbStatus">
+        <property name="geometry">
+         <rect>
+          <x>784</x>
+          <y>764</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>- Pilih -</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Aktif</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Cuti</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Lulus</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QLabel" name="label_txtTtl">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>802</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Tempat, tanggal lahir</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtTtl">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>822</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_cmbJk">
+        <property name="geometry">
+         <rect>
+          <x>560</x>
+          <y>802</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Jenis kelamin</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="cmbJk">
+        <property name="geometry">
+         <rect>
+          <x>560</x>
+          <y>822</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>- Pilih -</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Laki-laki</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Perempuan</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QLabel" name="label_cmbAgama">
+        <property name="geometry">
+         <rect>
+          <x>784</x>
+          <y>802</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Agama</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="cmbAgama">
+        <property name="geometry">
+         <rect>
+          <x>784</x>
+          <y>822</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>- Pilih -</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Islam</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Kristen Protestan</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Katolik</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Hindu</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Buddha</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Konghucu</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QLabel" name="label_txtHp">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>860</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>No. HP</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtHp">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>880</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtEmail">
+        <property name="geometry">
+         <rect>
+          <x>560</x>
+          <y>860</y>
+          <width>432</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Email</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtEmail">
+        <property name="geometry">
+         <rect>
+          <x>560</x>
+          <y>880</y>
+          <width>432</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="labelAlamat">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>922</y>
+          <width>656</width>
+          <height>24</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Alamat</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>sub</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtDesa">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>952</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Desa</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtDesa">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>972</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtRtRw">
+        <property name="geometry">
+         <rect>
+          <x>560</x>
+          <y>952</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>RT/RW</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtRtRw">
+        <property name="geometry">
+         <rect>
+          <x>560</x>
+          <y>972</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtKodePos">
+        <property name="geometry">
+         <rect>
+          <x>784</x>
+          <y>952</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Kode pos</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtKodePos">
+        <property name="geometry">
+         <rect>
+          <x>784</x>
+          <y>972</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtKel">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>1010</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Kelurahan</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtKel">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>1030</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtKec">
+        <property name="geometry">
+         <rect>
+          <x>560</x>
+          <y>1010</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Kecamatan</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtKec">
+        <property name="geometry">
+         <rect>
+          <x>560</x>
+          <y>1030</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtKab">
+        <property name="geometry">
+         <rect>
+          <x>784</x>
+          <y>1010</y>
+          <width>208</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Kabupaten</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtKab">
+        <property name="geometry">
+         <rect>
+          <x>784</x>
+          <y>1030</y>
+          <width>208</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtProv">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>1068</y>
+          <width>656</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Provinsi</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtProv">
+        <property name="geometry">
+         <rect>
+          <x>336</x>
+          <y>1088</y>
+          <width>656</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtNamaAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>686</y>
+          <width>378</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Nama</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtNamaAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>706</y>
+          <width>378</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtHpAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>744</y>
+          <width>378</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>No. HP</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtHpAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>764</y>
+          <width>378</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_cmbAgamaAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>802</y>
+          <width>378</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Agama</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="cmbAgamaAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>822</y>
+          <width>378</width>
+          <height>32</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>- Pilih -</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Islam</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Kristen Protestan</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Katolik</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Hindu</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Buddha</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Konghucu</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QLabel" name="labelAlamatAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>922</y>
+          <width>378</width>
+          <height>24</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Alamat</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>sub</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtDesaAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>952</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Desa</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtDesaAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>972</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtRtRwAyah">
+        <property name="geometry">
+         <rect>
+          <x>1245</x>
+          <y>952</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>RT/RW</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtRtRwAyah">
+        <property name="geometry">
+         <rect>
+          <x>1245</x>
+          <y>972</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtKelAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>1010</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Kelurahan</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtKelAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>1030</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtKecAyah">
+        <property name="geometry">
+         <rect>
+          <x>1245</x>
+          <y>1010</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Kecamatan</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtKecAyah">
+        <property name="geometry">
+         <rect>
+          <x>1245</x>
+          <y>1030</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtKabAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>1068</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Kabupaten</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtKabAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>1088</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtProvAyah">
+        <property name="geometry">
+         <rect>
+          <x>1245</x>
+          <y>1068</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Provinsi</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtProvAyah">
+        <property name="geometry">
+         <rect>
+          <x>1245</x>
+          <y>1088</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtKodePosAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>1126</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Kode pos</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtKodePosAyah">
+        <property name="geometry">
+         <rect>
+          <x>1048</x>
+          <y>1146</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtNamaIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>686</y>
+          <width>378</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Nama</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtNamaIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>706</y>
+          <width>378</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtHpIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>744</y>
+          <width>378</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>No. HP</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtHpIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>764</y>
+          <width>378</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_cmbAgamaIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>802</y>
+          <width>378</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Agama</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QComboBox" name="cmbAgamaIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>822</y>
+          <width>378</width>
+          <height>32</height>
+         </rect>
+        </property>
+        <item>
+         <property name="text">
+          <string>- Pilih -</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Islam</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Kristen Protestan</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Katolik</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Hindu</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Buddha</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Konghucu</string>
+         </property>
+        </item>
+       </widget>
+       <widget class="QLabel" name="labelAlamatIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>922</y>
+          <width>378</width>
+          <height>24</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Alamat</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>sub</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtDesaIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>952</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Desa</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtDesaIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>972</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtRtRwIbu">
+        <property name="geometry">
+         <rect>
+          <x>1679</x>
+          <y>952</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>RT/RW</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtRtRwIbu">
+        <property name="geometry">
+         <rect>
+          <x>1679</x>
+          <y>972</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtKelIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>1010</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Kelurahan</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtKelIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>1030</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtKecIbu">
+        <property name="geometry">
+         <rect>
+          <x>1679</x>
+          <y>1010</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Kecamatan</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtKecIbu">
+        <property name="geometry">
+         <rect>
+          <x>1679</x>
+          <y>1030</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtKabIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>1068</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Kabupaten</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtKabIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>1088</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtProvIbu">
+        <property name="geometry">
+         <rect>
+          <x>1679</x>
+          <y>1068</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Provinsi</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtProvIbu">
+        <property name="geometry">
+         <rect>
+          <x>1679</x>
+          <y>1088</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_txtKodePosIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>1126</y>
+          <width>181</width>
+          <height>18</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Kode pos</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>field</string>
+        </property>
+       </widget>
+       <widget class="QLineEdit" name="txtKodePosIbu">
+        <property name="geometry">
+         <rect>
+          <x>1482</x>
+          <y>1146</y>
+          <width>181</width>
+          <height>32</height>
+         </rect>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="btnBatal">
+        <property name="geometry">
+         <rect>
+          <x>1630</x>
+          <y>1232</y>
+          <width>110</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Batal</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>sekunder</string>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="btnSimpan">
+        <property name="geometry">
+         <rect>
+          <x>1752</x>
+          <y>1232</y>
+          <width>128</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>Simpan</string>
+        </property>
+        <property name="role" stdset="0">
+         <string>primer</string>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources />
+ <connections />
+ <tabstops>
+  <tabstop>txtCari</tabstop>
+  <tabstop>cmbFilterProdi</tabstop>
+  <tabstop>cmbFilterStatus</tabstop>
+  <tabstop>btnTambah</tabstop>
+  <tabstop>btnEdit</tabstop>
+  <tabstop>btnHapus</tabstop>
+  <tabstop>btnGantiFoto</tabstop>
+  <tabstop>txtNama</tabstop>
+  <tabstop>txtNim</tabstop>
+  <tabstop>cmbProdi</tabstop>
+  <tabstop>txtAngkatan</tabstop>
+  <tabstop>cmbStatus</tabstop>
+  <tabstop>txtTtl</tabstop>
+  <tabstop>cmbJk</tabstop>
+  <tabstop>cmbAgama</tabstop>
+  <tabstop>txtHp</tabstop>
+  <tabstop>txtEmail</tabstop>
+  <tabstop>txtDesa</tabstop>
+  <tabstop>txtRtRw</tabstop>
+  <tabstop>txtKodePos</tabstop>
+  <tabstop>txtKel</tabstop>
+  <tabstop>txtKec</tabstop>
+  <tabstop>txtKab</tabstop>
+  <tabstop>txtProv</tabstop>
+  <tabstop>txtNamaAyah</tabstop>
+  <tabstop>txtHpAyah</tabstop>
+  <tabstop>cmbAgamaAyah</tabstop>
+  <tabstop>txtDesaAyah</tabstop>
+  <tabstop>txtRtRwAyah</tabstop>
+  <tabstop>txtKelAyah</tabstop>
+  <tabstop>txtKecAyah</tabstop>
+  <tabstop>txtKabAyah</tabstop>
+  <tabstop>txtProvAyah</tabstop>
+  <tabstop>txtKodePosAyah</tabstop>
+  <tabstop>txtNamaIbu</tabstop>
+  <tabstop>txtHpIbu</tabstop>
+  <tabstop>cmbAgamaIbu</tabstop>
+  <tabstop>txtDesaIbu</tabstop>
+  <tabstop>txtRtRwIbu</tabstop>
+  <tabstop>txtKelIbu</tabstop>
+  <tabstop>txtKecIbu</tabstop>
+  <tabstop>txtKabIbu</tabstop>
+  <tabstop>txtProvIbu</tabstop>
+  <tabstop>txtKodePosIbu</tabstop>
+  <tabstop>btnBatal</tabstop>
+  <tabstop>btnSimpan</tabstop>
+ </tabstops>
+</ui>

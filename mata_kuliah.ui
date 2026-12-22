@@ -1,0 +1,1367 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>Akademik</class>
+  <widget class="QWidget" name="Akademik">
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>1280</width>
+        <height>910</height>
+      </rect>
+    </property>
+    <property name="styleSheet">
+      <string>#Akademik {background-color:#FFFFFF;border:none;border-radius:0px;}</string>
+    </property>
+    <property name="windowTitle">
+      <string>Akademik | Manajemen Mata Kuliah</string>
+    </property>
+    <widget class="QFrame" name="sidebar">
+      <property name="geometry">
+        <rect>
+          <x>0</x>
+          <y>0</y>
+          <width>245</width>
+          <height>910</height>
+        </rect>
+      </property>
+      <property name="styleSheet">
+        <string>#sidebar {background-color:#4F1787;border:none;border-radius:0px;}</string>
+      </property>
+      <widget class="QLabel" name="logo">
+        <property name="geometry">
+          <rect>
+            <x>9</x>
+            <y>67</y>
+            <width>68</width>
+            <height>68</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#logo {background:transparent;border:none;}</string>
+        </property>
+        <property name="pixmap">
+          <pixmap>icons/logo.png</pixmap>
+        </property>
+        <property name="scaledContents">
+          <bool>true</bool>
+        </property>
+        <property name="focusPolicy">
+          <enum>Qt::NoFocus</enum>
+        </property>
+      </widget>
+      <widget class="QLabel" name="brand">
+        <property name="geometry">
+          <rect>
+            <x>89</x>
+            <y>80</y>
+            <width>153</width>
+            <height>35</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#brand {font-family:"Poppins SemiBold";font-size:25px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Akademik</string>
+        </property>
+      </widget>
+      <widget class="QLabel" name="tagline">
+        <property name="geometry">
+          <rect>
+            <x>88</x>
+            <y>109</y>
+            <width>157</width>
+            <height>16</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#tagline {font-family:"Poppins";font-size:9px;color:#FFFFFF;font-weight:bold;}</string>
+        </property>
+        <property name="text">
+          <string>Sistem Informasi Akademik</string>
+        </property>
+      </widget>
+      <widget class="QFrame" name="aktif">
+        <property name="geometry">
+          <rect>
+            <x>-4</x>
+            <y>211</y>
+            <width>12</width>
+            <height>24</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#aktif {background-color:#FFFFFF;border:none;border-radius:4px;}</string>
+        </property>
+      </widget>
+      <widget class="QPushButton" name="menu0">
+        <property name="geometry">
+          <rect>
+            <x>55</x>
+            <y>197</y>
+            <width>188</width>
+            <height>52</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#menu0 {background-color:transparent;border:none;border-radius:0px;font-family:"Poppins SemiBold";font-size:18px;color:#FFFFFF;text-align:left;}</string>
+        </property>
+        <property name="text">
+          <string>Dashboard</string>
+        </property>
+      </widget>
+      <widget class="QPushButton" name="menu1">
+        <property name="geometry">
+          <rect>
+            <x>55</x>
+            <y>250</y>
+            <width>188</width>
+            <height>52</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#menu1 {background-color:transparent;border:none;border-radius:0px;font-family:"Poppins Medium";font-size:18px;color:#a279c6;text-align:left;}</string>
+        </property>
+        <property name="text">
+          <string>Data Mahasiswa</string>
+        </property>
+      </widget>
+      <widget class="QPushButton" name="menu2">
+        <property name="geometry">
+          <rect>
+            <x>55</x>
+            <y>303</y>
+            <width>188</width>
+            <height>52</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#menu2 {background-color:transparent;border:none;border-radius:0px;font-family:"Poppins Medium";font-size:18px;color:#a279c6;text-align:left;}</string>
+        </property>
+        <property name="text">
+          <string>Pengisian KRS</string>
+        </property>
+      </widget>
+      <widget class="QPushButton" name="menu3">
+        <property name="geometry">
+          <rect>
+            <x>55</x>
+            <y>357</y>
+            <width>188</width>
+            <height>52</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#menu3 {background-color:transparent;border:none;border-radius:0px;font-family:"Poppins Medium";font-size:18px;color:#a279c6;text-align:left;}</string>
+        </property>
+        <property name="text">
+          <string>Pengisian KHS</string>
+        </property>
+      </widget>
+      <widget class="QPushButton" name="menu4">
+        <property name="geometry">
+          <rect>
+            <x>55</x>
+            <y>417</y>
+            <width>188</width>
+            <height>52</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#menu4 {background-color:transparent;border:none;border-radius:0px;font-family:"Poppins Medium";font-size:18px;color:#a279c6;text-align:left;}</string>
+        </property>
+        <property name="text">
+          <string>Pencarian dan
+Laporan</string>
+        </property>
+      </widget>
+      <widget class="QPushButton" name="menu5">
+        <property name="geometry">
+          <rect>
+            <x>55</x>
+            <y>823</y>
+            <width>188</width>
+            <height>52</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#menu5 {background-color:transparent;border:none;border-radius:0px;font-family:"Poppins Medium";font-size:18px;color:#a279c6;text-align:left;}</string>
+        </property>
+        <property name="text">
+          <string>Keluar</string>
+        </property>
+      </widget>
+      <widget class="QFrame" name="garis">
+        <property name="geometry">
+          <rect>
+            <x>29</x>
+            <y>798</y>
+            <width>175</width>
+            <height>1</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#garis {background-color:#FFFFFF;border:none;border-radius:0px;}</string>
+        </property>
+      </widget>
+    </widget>
+    <widget class="QLabel" name="home">
+      <property name="geometry">
+        <rect>
+          <x>277</x>
+          <y>24</y>
+          <width>16</width>
+          <height>16</height>
+        </rect>
+      </property>
+      <property name="styleSheet">
+        <string>#home {background:transparent;border:none;}</string>
+      </property>
+      <property name="pixmap">
+        <pixmap>icons/home.png</pixmap>
+      </property>
+      <property name="scaledContents">
+        <bool>true</bool>
+      </property>
+      <property name="focusPolicy">
+        <enum>Qt::NoFocus</enum>
+      </property>
+    </widget>
+    <widget class="QLabel" name="next">
+      <property name="geometry">
+        <rect>
+          <x>388</x>
+          <y>24</y>
+          <width>15</width>
+          <height>15</height>
+        </rect>
+      </property>
+      <property name="styleSheet">
+        <string>#next {background:transparent;border:none;}</string>
+      </property>
+      <property name="pixmap">
+        <pixmap>icons/next.png</pixmap>
+      </property>
+      <property name="scaledContents">
+        <bool>true</bool>
+      </property>
+      <property name="focusPolicy">
+        <enum>Qt::NoFocus</enum>
+      </property>
+    </widget>
+    <widget class="QLabel" name="awal">
+      <property name="geometry">
+        <rect>
+          <x>300</x>
+          <y>16</y>
+          <width>100</width>
+          <height>31</height>
+        </rect>
+      </property>
+      <property name="styleSheet">
+        <string>#awal {font-family:"Poppins Medium";font-size:14px;color:#9795a2;}</string>
+      </property>
+      <property name="text">
+        <string>Dashboard</string>
+      </property>
+    </widget>
+    <widget class="QLabel" name="lokasi">
+      <property name="geometry">
+        <rect>
+          <x>415</x>
+          <y>16</y>
+          <width>270</width>
+          <height>31</height>
+        </rect>
+      </property>
+      <property name="styleSheet">
+        <string>#lokasi {font-family:"Poppins Medium";font-size:14px;color:black;}</string>
+      </property>
+      <property name="text">
+        <string>Manajemen Mata Kuliah</string>
+      </property>
+    </widget>
+    <widget class="QLabel" name="peran">
+      <property name="geometry">
+        <rect>
+          <x>1166</x>
+          <y>16</y>
+          <width>100</width>
+          <height>31</height>
+        </rect>
+      </property>
+      <property name="styleSheet">
+        <string>#peran {font-family:"Poppins Medium";font-size:14px;color:black;}</string>
+      </property>
+      <property name="text">
+        <string>Mahasiswa</string>
+      </property>
+    </widget>
+    <widget class="QFrame" name="avatar">
+      <property name="geometry">
+        <rect>
+          <x>1123</x>
+          <y>13</y>
+          <width>36</width>
+          <height>36</height>
+        </rect>
+      </property>
+      <property name="styleSheet">
+        <string>#avatar {background-color:#1C0533;border:none;border-radius:18px;}</string>
+      </property>
+      <widget class="QLabel" name="user">
+        <property name="geometry">
+          <rect>
+            <x>2</x>
+            <y>2</y>
+            <width>32</width>
+            <height>32</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#user {background:transparent;border:none;}</string>
+        </property>
+        <property name="pixmap">
+          <pixmap>icons/user.png</pixmap>
+        </property>
+        <property name="scaledContents">
+          <bool>true</bool>
+        </property>
+        <property name="focusPolicy">
+          <enum>Qt::NoFocus</enum>
+        </property>
+      </widget>
+    </widget>
+    <widget class="QFrame" name="headerPanel">
+      <property name="geometry">
+        <rect>
+          <x>279</x>
+          <y>65</y>
+          <width>970</width>
+          <height>177</height>
+        </rect>
+      </property>
+      <property name="styleSheet">
+        <string>#headerPanel {background-color:#4F1787;border:none;border-radius:14px;}</string>
+      </property>
+      <widget class="QFrame" name="buku">
+        <property name="geometry">
+          <rect>
+            <x>35</x>
+            <y>44</y>
+            <width>90</width>
+            <height>88</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#buku {background-color:#1C0533;border:none;border-radius:21px;}</string>
+        </property>
+        <widget class="QLabel" name="book">
+          <property name="geometry">
+            <rect>
+              <x>14</x>
+              <y>11</y>
+              <width>62</width>
+              <height>62</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#book {background:transparent;border:none;}</string>
+          </property>
+          <property name="pixmap">
+            <pixmap>icons/book.png</pixmap>
+          </property>
+          <property name="scaledContents">
+            <bool>true</bool>
+          </property>
+          <property name="focusPolicy">
+            <enum>Qt::NoFocus</enum>
+          </property>
+        </widget>
+      </widget>
+      <widget class="QLabel" name="judul">
+        <property name="geometry">
+          <rect>
+            <x>143</x>
+            <y>58</y>
+            <width>550</width>
+            <height>37</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#judul {font-family:"Poppins SemiBold";font-size:26px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Manajemen Mata Kuliah</string>
+        </property>
+      </widget>
+      <widget class="QLabel" name="info">
+        <property name="geometry">
+          <rect>
+            <x>143</x>
+            <y>88</y>
+            <width>600</width>
+            <height>32</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#info {font-family:"Poppins Medium";font-size:20px;color:#8051ac;}</string>
+        </property>
+        <property name="text">
+          <string>Kelola Informasi mata kuliah mahasiswa.</string>
+        </property>
+      </widget>
+      <widget class="QPushButton" name="cetak">
+        <property name="geometry">
+          <rect>
+            <x>822</x>
+            <y>67</y>
+            <width>99</width>
+            <height>41</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cetak {background-color:#1C0533;border:none;border-radius:10px;font-family:"Poppins Medium";font-size:9px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Cetak</string>
+        </property>
+      </widget>
+    </widget>
+    <widget class="QFrame" name="formPanel">
+      <property name="geometry">
+        <rect>
+          <x>279</x>
+          <y>266</y>
+          <width>970</width>
+          <height>367</height>
+        </rect>
+      </property>
+      <property name="styleSheet">
+        <string>#formPanel {background-color:#4F1787;border:none;border-radius:14px;}</string>
+      </property>
+      <widget class="QLabel" name="tambah">
+        <property name="geometry">
+          <rect>
+            <x>28</x>
+            <y>20</y>
+            <width>500</width>
+            <height>38</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#tambah {font-family:"Poppins SemiBold";font-size:26px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Tambah Mata Kuliah</string>
+        </property>
+      </widget>
+      <widget class="QLabel" name="petunjuk">
+        <property name="geometry">
+          <rect>
+            <x>28</x>
+            <y>48</y>
+            <width>650</width>
+            <height>36</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#petunjuk {font-family:"Poppins Medium";font-size:22px;color:#7844a7;}</string>
+        </property>
+        <property name="text">
+          <string>Masukan informasi mata kuliah baru.</string>
+        </property>
+      </widget>
+      <widget class="QLabel" name="lblprodi">
+        <property name="geometry">
+          <rect>
+            <x>28</x>
+            <y>94</y>
+            <width>250</width>
+            <height>29</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#lblprodi {font-family:"Poppins Medium";font-size:16px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Prodi</string>
+        </property>
+      </widget>
+      <widget class="QFrame" name="boxprodi">
+        <property name="geometry">
+          <rect>
+            <x>28</x>
+            <y>126</y>
+            <width>411</width>
+            <height>51</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#boxprodi {border:1px solid #8d58b5;border-radius:9px;}</string>
+        </property>
+        <widget class="QLabel" name="iconprodi">
+          <property name="geometry">
+            <rect>
+              <x>16</x>
+              <y>14</y>
+              <width>24</width>
+              <height>24</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#iconprodi {background:transparent;border:none;}</string>
+          </property>
+          <property name="pixmap">
+            <pixmap>icons/iconprodi.png</pixmap>
+          </property>
+          <property name="scaledContents">
+            <bool>true</bool>
+          </property>
+          <property name="focusPolicy">
+            <enum>Qt::NoFocus</enum>
+          </property>
+        </widget>
+        <widget class="QLineEdit" name="prodi">
+          <property name="geometry">
+            <rect>
+              <x>63</x>
+              <y>3</y>
+              <width>344</width>
+              <height>45</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#prodi {background-color:transparent;border:none;border-radius:0px;font-family:"Poppins Medium";font-size:14px;color:#FFFFFF;}</string>
+          </property>
+          <property name="placeholderText">
+            <string>TI012</string>
+          </property>
+        </widget>
+      </widget>
+      <widget class="QLabel" name="lblnamaMK">
+        <property name="geometry">
+          <rect>
+            <x>496</x>
+            <y>94</y>
+            <width>250</width>
+            <height>29</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#lblnamaMK {font-family:"Poppins Medium";font-size:16px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Nama MK</string>
+        </property>
+      </widget>
+      <widget class="QFrame" name="boxnamaMK">
+        <property name="geometry">
+          <rect>
+            <x>496</x>
+            <y>126</y>
+            <width>411</width>
+            <height>51</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#boxnamaMK {border:1px solid #8d58b5;border-radius:9px;}</string>
+        </property>
+        <widget class="QLabel" name="iconnamaMK">
+          <property name="geometry">
+            <rect>
+              <x>16</x>
+              <y>14</y>
+              <width>24</width>
+              <height>24</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#iconnamaMK {background:transparent;border:none;}</string>
+          </property>
+          <property name="pixmap">
+            <pixmap>icons/iconnamaMK.png</pixmap>
+          </property>
+          <property name="scaledContents">
+            <bool>true</bool>
+          </property>
+          <property name="focusPolicy">
+            <enum>Qt::NoFocus</enum>
+          </property>
+        </widget>
+        <widget class="QLineEdit" name="namaMK">
+          <property name="geometry">
+            <rect>
+              <x>63</x>
+              <y>3</y>
+              <width>344</width>
+              <height>45</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#namaMK {background-color:transparent;border:none;border-radius:0px;font-family:"Poppins Medium";font-size:14px;color:#FFFFFF;}</string>
+          </property>
+          <property name="placeholderText">
+            <string>Nama Mahasiswa</string>
+          </property>
+        </widget>
+      </widget>
+      <widget class="QLabel" name="lblkodeMK">
+        <property name="geometry">
+          <rect>
+            <x>28</x>
+            <y>189</y>
+            <width>250</width>
+            <height>29</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#lblkodeMK {font-family:"Poppins Medium";font-size:16px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Kode MK</string>
+        </property>
+      </widget>
+      <widget class="QFrame" name="boxkodeMK">
+        <property name="geometry">
+          <rect>
+            <x>28</x>
+            <y>221</y>
+            <width>411</width>
+            <height>51</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#boxkodeMK {border:1px solid #8d58b5;border-radius:9px;}</string>
+        </property>
+        <widget class="QLabel" name="iconkodeMK">
+          <property name="geometry">
+            <rect>
+              <x>16</x>
+              <y>14</y>
+              <width>24</width>
+              <height>24</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#iconkodeMK {background:transparent;border:none;}</string>
+          </property>
+          <property name="pixmap">
+            <pixmap>icons/iconkodeMK.png</pixmap>
+          </property>
+          <property name="scaledContents">
+            <bool>true</bool>
+          </property>
+          <property name="focusPolicy">
+            <enum>Qt::NoFocus</enum>
+          </property>
+        </widget>
+        <widget class="QComboBox" name="kodeMK">
+          <property name="geometry">
+            <rect>
+              <x>63</x>
+              <y>3</y>
+              <width>344</width>
+              <height>45</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#kodeMK {background-color:transparent;border:none;border-radius:0px;font-family:"Poppins Medium";font-size:14px;color:#9161b9;} QComboBox::drop-down {border:none;width:47px;} QComboBox::down-arrow {image:none;}</string>
+          </property>
+          <item>
+            <property name="text">
+              <string>Pilih Program Studi</string>
+            </property>
+          </item>
+          <item>
+            <property name="text">
+              <string>Teknologi Informasi</string>
+            </property>
+          </item>
+        </widget>
+        <widget class="QLabel" name="arrowkodeMK">
+          <property name="geometry">
+            <rect>
+              <x>377</x>
+              <y>16</y>
+              <width>19</width>
+              <height>19</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#arrowkodeMK {background:transparent;border:none;}</string>
+          </property>
+          <property name="pixmap">
+            <pixmap>icons/arrowkodeMK.png</pixmap>
+          </property>
+          <property name="scaledContents">
+            <bool>true</bool>
+          </property>
+          <property name="focusPolicy">
+            <enum>Qt::NoFocus</enum>
+          </property>
+        </widget>
+      </widget>
+      <widget class="QLabel" name="lblsemester">
+        <property name="geometry">
+          <rect>
+            <x>496</x>
+            <y>189</y>
+            <width>250</width>
+            <height>29</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#lblsemester {font-family:"Poppins Medium";font-size:16px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Semester</string>
+        </property>
+      </widget>
+      <widget class="QFrame" name="boxsemester">
+        <property name="geometry">
+          <rect>
+            <x>496</x>
+            <y>221</y>
+            <width>411</width>
+            <height>51</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#boxsemester {border:1px solid #8d58b5;border-radius:9px;}</string>
+        </property>
+        <widget class="QLabel" name="iconsemester">
+          <property name="geometry">
+            <rect>
+              <x>16</x>
+              <y>14</y>
+              <width>24</width>
+              <height>24</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#iconsemester {background:transparent;border:none;}</string>
+          </property>
+          <property name="pixmap">
+            <pixmap>icons/iconsemester.png</pixmap>
+          </property>
+          <property name="scaledContents">
+            <bool>true</bool>
+          </property>
+          <property name="focusPolicy">
+            <enum>Qt::NoFocus</enum>
+          </property>
+        </widget>
+        <widget class="QComboBox" name="semester">
+          <property name="geometry">
+            <rect>
+              <x>63</x>
+              <y>3</y>
+              <width>344</width>
+              <height>45</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#semester {background-color:transparent;border:none;border-radius:0px;font-family:"Poppins Medium";font-size:14px;color:#9161b9;} QComboBox::drop-down {border:none;width:47px;} QComboBox::down-arrow {image:none;}</string>
+          </property>
+          <item>
+            <property name="text">
+              <string>Pilih Semester</string>
+            </property>
+          </item>
+          <item>
+            <property name="text">
+              <string>Semester 1</string>
+            </property>
+          </item>
+          <item>
+            <property name="text">
+              <string>Semester 2</string>
+            </property>
+          </item>
+          <item>
+            <property name="text">
+              <string>Semester 3</string>
+            </property>
+          </item>
+          <item>
+            <property name="text">
+              <string>Semester 4</string>
+            </property>
+          </item>
+          <item>
+            <property name="text">
+              <string>Semester 5</string>
+            </property>
+          </item>
+          <item>
+            <property name="text">
+              <string>Semester 6</string>
+            </property>
+          </item>
+          <item>
+            <property name="text">
+              <string>Semester 7</string>
+            </property>
+          </item>
+          <item>
+            <property name="text">
+              <string>Semester 8</string>
+            </property>
+          </item>
+        </widget>
+        <widget class="QLabel" name="arrowsemester">
+          <property name="geometry">
+            <rect>
+              <x>377</x>
+              <y>16</y>
+              <width>19</width>
+              <height>19</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#arrowsemester {background:transparent;border:none;}</string>
+          </property>
+          <property name="pixmap">
+            <pixmap>icons/arrowsemester.png</pixmap>
+          </property>
+          <property name="scaledContents">
+            <bool>true</bool>
+          </property>
+          <property name="focusPolicy">
+            <enum>Qt::NoFocus</enum>
+          </property>
+        </widget>
+      </widget>
+      <widget class="QPushButton" name="simpan">
+        <property name="geometry">
+          <rect>
+            <x>28</x>
+            <y>303</y>
+            <width>85</width>
+            <height>35</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#simpan {background-color:#1C0533;border:none;border-radius:8px;font-family:"Poppins Medium";font-size:8px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Simpan</string>
+        </property>
+      </widget>
+      <widget class="QPushButton" name="update">
+        <property name="geometry">
+          <rect>
+            <x>133</x>
+            <y>303</y>
+            <width>85</width>
+            <height>35</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#update {background-color:#8B4FC7;border:none;border-radius:8px;font-family:"Poppins Medium";font-size:8px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Update</string>
+        </property>
+      </widget>
+      <widget class="QPushButton" name="hapus">
+        <property name="geometry">
+          <rect>
+            <x>238</x>
+            <y>303</y>
+            <width>85</width>
+            <height>35</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#hapus {background-color:#8B4FC7;border:none;border-radius:8px;font-family:"Poppins Medium";font-size:8px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Hapus</string>
+        </property>
+      </widget>
+    </widget>
+    <widget class="QFrame" name="daftar">
+      <property name="geometry">
+        <rect>
+          <x>278</x>
+          <y>658</y>
+          <width>970</width>
+          <height>230</height>
+        </rect>
+      </property>
+      <property name="styleSheet">
+        <string>#daftar {background-color:#4F1787;border:none;border-radius:14px;}</string>
+      </property>
+      <widget class="QLabel" name="judulList">
+        <property name="geometry">
+          <rect>
+            <x>14</x>
+            <y>19</y>
+            <width>510</width>
+            <height>36</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#judulList {font-family:"Poppins SemiBold";font-size:22px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Daftar Mata Kuliah</string>
+        </property>
+      </widget>
+      <widget class="QLineEdit" name="cari">
+        <property name="geometry">
+          <rect>
+            <x>14</x>
+            <y>58</y>
+            <width>933</width>
+            <height>39</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cari {background-color:#1C0533;border:none;border-radius:13px;font-family:"Poppins Medium";font-size:14px;color:#FFFFFF;padding-left:28px;}</string>
+        </property>
+        <property name="placeholderText">
+          <string>Cari Mata Kuliah.....</string>
+        </property>
+      </widget>
+      <widget class="QLabel" name="lup">
+        <property name="geometry">
+          <rect>
+            <x>24</x>
+            <y>70</y>
+            <width>17</width>
+            <height>17</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#lup {background:transparent;border:none;}</string>
+        </property>
+        <property name="pixmap">
+          <pixmap>icons/lup.png</pixmap>
+        </property>
+        <property name="scaledContents">
+          <bool>true</bool>
+        </property>
+        <property name="focusPolicy">
+          <enum>Qt::NoFocus</enum>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell00">
+        <property name="geometry">
+          <rect>
+            <x>0</x>
+            <y>110</y>
+            <width>101</width>
+            <height>26</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell00 {font-family:"Poppins Medium";font-size:14px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>KODE MK</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell10">
+        <property name="geometry">
+          <rect>
+            <x>0</x>
+            <y>144</y>
+            <width>101</width>
+            <height>26</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell10 {font-family:"Poppins SemiBold";font-size:14px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>TI101</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell20">
+        <property name="geometry">
+          <rect>
+            <x>0</x>
+            <y>179</y>
+            <width>101</width>
+            <height>26</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell20 {font-family:"Poppins SemiBold";font-size:14px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>TI102</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell01">
+        <property name="geometry">
+          <rect>
+            <x>169</x>
+            <y>110</y>
+            <width>194</width>
+            <height>26</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell01 {font-family:"Poppins Medium";font-size:14px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>MATA KULIAH</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell11">
+        <property name="geometry">
+          <rect>
+            <x>169</x>
+            <y>144</y>
+            <width>194</width>
+            <height>26</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell11 {font-family:"Poppins SemiBold";font-size:14px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Pemrograman Dasar</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell21">
+        <property name="geometry">
+          <rect>
+            <x>169</x>
+            <y>179</y>
+            <width>194</width>
+            <height>26</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell21 {font-family:"Poppins SemiBold";font-size:14px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Komputer Grafis</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell02">
+        <property name="geometry">
+          <rect>
+            <x>364</x>
+            <y>110</y>
+            <width>188</width>
+            <height>26</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell02 {font-family:"Poppins Medium";font-size:14px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>PRODI</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell12">
+        <property name="geometry">
+          <rect>
+            <x>364</x>
+            <y>144</y>
+            <width>188</width>
+            <height>26</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell12 {font-family:"Poppins SemiBold";font-size:14px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Teknologi Informasi</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell22">
+        <property name="geometry">
+          <rect>
+            <x>364</x>
+            <y>179</y>
+            <width>188</width>
+            <height>26</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell22 {font-family:"Poppins SemiBold";font-size:14px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>Teknologi Informasi</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell03">
+        <property name="geometry">
+          <rect>
+            <x>639</x>
+            <y>110</y>
+            <width>104</width>
+            <height>26</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell03 {font-family:"Poppins Medium";font-size:14px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>SEMESTER</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell13">
+        <property name="geometry">
+          <rect>
+            <x>639</x>
+            <y>147</y>
+            <width>104</width>
+            <height>20</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell13 {font-family:"Poppins SemiBold";font-size:14px;color:#FFFFFF;background-color:#6365D2;border:none;border-radius:10px;}</string>
+        </property>
+        <property name="text">
+          <string>Semester 1</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell23">
+        <property name="geometry">
+          <rect>
+            <x>639</x>
+            <y>182</y>
+            <width>104</width>
+            <height>20</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell23 {font-family:"Poppins SemiBold";font-size:14px;color:#FFFFFF;background-color:#6365D2;border:none;border-radius:10px;}</string>
+        </property>
+        <property name="text">
+          <string>Semester 2</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QLabel" name="cell04">
+        <property name="geometry">
+          <rect>
+            <x>840</x>
+            <y>110</y>
+            <width>98</width>
+            <height>26</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#cell04 {font-family:"Poppins Medium";font-size:14px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string>AKSI</string>
+        </property>
+        <property name="alignment">
+          <set>Qt::AlignCenter</set>
+        </property>
+      </widget>
+      <widget class="QPushButton" name="Edit1">
+        <property name="geometry">
+          <rect>
+            <x>855</x>
+            <y>142</y>
+            <width>33</width>
+            <height>31</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#Edit1 {background-color:#6365D2;border:none;border-radius:8px;font-family:"Poppins Medium";font-size:9px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string />
+        </property>
+        <property name="toolTip">
+          <string>Edit TI101</string>
+        </property>
+        <widget class="QLabel" name="icoEdit1">
+          <property name="geometry">
+            <rect>
+              <x>7</x>
+              <y>6</y>
+              <width>19</width>
+              <height>19</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#icoEdit1 {background:transparent;border:none;}</string>
+          </property>
+          <property name="pixmap">
+            <pixmap>icons/icoEdit1.png</pixmap>
+          </property>
+          <property name="scaledContents">
+            <bool>true</bool>
+          </property>
+          <property name="focusPolicy">
+            <enum>Qt::NoFocus</enum>
+          </property>
+        </widget>
+      </widget>
+      <widget class="QPushButton" name="Hapus1">
+        <property name="geometry">
+          <rect>
+            <x>893</x>
+            <y>142</y>
+            <width>33</width>
+            <height>31</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#Hapus1 {background-color:#E53C61;border:none;border-radius:8px;font-family:"Poppins Medium";font-size:9px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string />
+        </property>
+        <property name="toolTip">
+          <string>Hapus TI101</string>
+        </property>
+        <widget class="QLabel" name="icoHapus1">
+          <property name="geometry">
+            <rect>
+              <x>7</x>
+              <y>6</y>
+              <width>19</width>
+              <height>19</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#icoHapus1 {background:transparent;border:none;}</string>
+          </property>
+          <property name="pixmap">
+            <pixmap>icons/icoHapus1.png</pixmap>
+          </property>
+          <property name="scaledContents">
+            <bool>true</bool>
+          </property>
+          <property name="focusPolicy">
+            <enum>Qt::NoFocus</enum>
+          </property>
+        </widget>
+      </widget>
+      <widget class="QPushButton" name="Edit2">
+        <property name="geometry">
+          <rect>
+            <x>855</x>
+            <y>178</y>
+            <width>33</width>
+            <height>31</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#Edit2 {background-color:#6365D2;border:none;border-radius:8px;font-family:"Poppins Medium";font-size:9px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string />
+        </property>
+        <property name="toolTip">
+          <string>Edit TI102</string>
+        </property>
+        <widget class="QLabel" name="icoEdit2">
+          <property name="geometry">
+            <rect>
+              <x>7</x>
+              <y>6</y>
+              <width>19</width>
+              <height>19</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#icoEdit2 {background:transparent;border:none;}</string>
+          </property>
+          <property name="pixmap">
+            <pixmap>icons/icoEdit2.png</pixmap>
+          </property>
+          <property name="scaledContents">
+            <bool>true</bool>
+          </property>
+          <property name="focusPolicy">
+            <enum>Qt::NoFocus</enum>
+          </property>
+        </widget>
+      </widget>
+      <widget class="QPushButton" name="Hapus2">
+        <property name="geometry">
+          <rect>
+            <x>893</x>
+            <y>178</y>
+            <width>33</width>
+            <height>31</height>
+          </rect>
+        </property>
+        <property name="styleSheet">
+          <string>#Hapus2 {background-color:#E53C61;border:none;border-radius:8px;font-family:"Poppins Medium";font-size:9px;color:#FFFFFF;}</string>
+        </property>
+        <property name="text">
+          <string />
+        </property>
+        <property name="toolTip">
+          <string>Hapus TI102</string>
+        </property>
+        <widget class="QLabel" name="icoHapus2">
+          <property name="geometry">
+            <rect>
+              <x>7</x>
+              <y>6</y>
+              <width>19</width>
+              <height>19</height>
+            </rect>
+          </property>
+          <property name="styleSheet">
+            <string>#icoHapus2 {background:transparent;border:none;}</string>
+          </property>
+          <property name="pixmap">
+            <pixmap>icons/icoHapus2.png</pixmap>
+          </property>
+          <property name="scaledContents">
+            <bool>true</bool>
+          </property>
+          <property name="focusPolicy">
+            <enum>Qt::NoFocus</enum>
+          </property>
+        </widget>
+      </widget>
+    </widget>
+  </widget>
+  <resources />
+  <connections />
+</ui>

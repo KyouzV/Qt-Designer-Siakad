@@ -1,0 +1,1110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SiakadDashboard</class>
+ <widget class="QMainWindow" name="SiakadDashboard">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1280</width>
+    <height>720</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>SIAKAD AMIKOM - Dashboard</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QMainWindow, QWidget#centralwidget { background: #ffffff; }
+QWidget { font-family: &quot;Segoe UI&quot;; color: #25232b; font-size: 13px; }
+QFrame#sidebar { background: #9825b5; border: none; }
+QLabel#brand { color: white; font-size: 34px; font-weight: 300; }
+QLabel#menuCaption { color: #f4dff9; font-size: 10px; font-weight: 700; }
+QPushButton#navButton { color: white; background: transparent; border: none; border-radius: 9px; text-align: left; padding: 10px 12px; font-size: 14px; font-weight: 600; }
+QPushButton#navButton:checked, QPushButton#navButton:hover { background: rgba(255,255,255,0.28); }
+QLabel#crumb { color: #85818a; font-size: 11px; }
+QLabel#pageTitle { color: #17151a; font-size: 30px; font-weight: 400; }
+QFrame#banner { background: #9825b5; border: none; border-radius: 18px; }
+QLabel#bannerTitle { color: white; font-size: 22px; font-weight: 700; }
+QLabel#bannerText { color: white; font-size: 13px; }
+QFrame.metricCard, QFrame.panel { background: white; border: 1px solid #9825b5; border-radius: 7px; }
+QLabel.metricCaption { color: #66616a; font-size: 12px; }
+QLabel.metricValue { color: #9825b5; font-size: 30px; font-weight: 700; }
+QLabel.metricHint { color: #8b8790; font-size: 11px; }
+QLabel.panelTitle { color: #292631; font-size: 16px; font-weight: 700; }
+QPushButton.dayButton { background: white; border: 1px solid #dedbe1; border-radius: 18px; padding: 7px 16px; color: #55515a; font-weight: 600; }
+QPushButton.dayButton:checked { background: #9825b5; color: white; border-color: #9825b5; }
+QFrame.scheduleRow { background: #faf9fb; border: 1px solid #e4e1e7; border-radius: 8px; }
+QFrame#fixedRow { background: #fffceb; border: 1px solid #e5ce22; border-radius: 8px; }
+QLabel.timeLabel { color: #74228c; font-weight: 700; }
+QLabel.typeTag { background: #f2e3f6; color: #792695; border-radius: 9px; padding: 6px 12px; }
+QLabel#fixedTag { background: #fff3a6; color: #806900; border: 1px solid #e7ca24; border-radius: 9px; padding: 6px 10px; font-size: 11px; }
+QLabel#summaryValue { color: #9825b5; font-size: 22px; font-weight: 700; }
+QFrame#progressTrack { background: #eadcf0; border: none; border-radius: 6px; }
+QFrame#progressFill { background: #9825b5; border: none; border-radius: 6px; }
+QLabel.notice { color: #55515a; font-size: 13px; }
+   </string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="rootLayout">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QFrame" name="sidebar">
+      <property name="minimumSize">
+       <size>
+        <width>243</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>243</width>
+        <height>16777215</height>
+       </size>
+      </property>
+      <layout class="QVBoxLayout" name="sidebarLayout">
+       <property name="leftMargin">
+        <number>28</number>
+       </property>
+       <property name="topMargin">
+        <number>34</number>
+       </property>
+       <property name="rightMargin">
+        <number>28</number>
+       </property>
+       <property name="bottomMargin">
+        <number>16</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="brand">
+         <property name="text">
+          <string>SIAKAD
+   AMIKOM</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="brandSpacer">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>24</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QLabel" name="menuCaption">
+         <property name="text">
+          <string>MENU UTAMA</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="dashboardbtn">
+         <property name="text">
+          <string>■  Dashboard</string>
+         </property>
+         <property name="checkable">
+          <bool>true</bool>
+         </property>
+         <property name="checked">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="datamahasiswabtn">
+         <property name="text">
+          <string>■  Data Mahasiswa</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="matkulbtn">
+         <property name="text">
+          <string>■  Data Mata Kuliah</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="krsbtn">
+         <property name="text">
+          <string>■  Pengisian KRS</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QPushButton" name="srcandlaporbtn">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>48</height>
+          </size>
+         </property>
+         <property name="text">
+          <string>■  Pencarian Dan Laporan</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="bottomSpacer">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QLabel" name="footer">
+         <property name="styleSheet">
+          <string notr="true">color:white; font-size:11px; border-top:1px solid white; padding-top:10px;</string>
+         </property>
+         <property name="text">
+          <string>Kelompok F  •  AMIKOM Surakarta</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <layout class="QVBoxLayout" name="contentLayout">
+      <property name="spacing">
+       <number>12</number>
+      </property>
+      <property name="leftMargin">
+       <number>50</number>
+      </property>
+      <property name="topMargin">
+       <number>38</number>
+      </property>
+      <property name="rightMargin">
+       <number>50</number>
+      </property>
+      <property name="bottomMargin">
+       <number>30</number>
+      </property>
+      <item>
+       <widget class="QLabel" name="crumb">
+        <property name="text">
+         <string>SISTEM INFORMASI AKADEMIK   /   DASHBOARD</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="pageTitle">
+        <property name="text">
+         <string>Dashboard</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QFrame" name="banner">
+        <property name="minimumSize">
+         <size>
+          <width>0</width>
+          <height>106</height>
+         </size>
+        </property>
+        <layout class="QVBoxLayout" name="bannerLayout">
+         <property name="leftMargin">
+          <number>28</number>
+         </property>
+         <property name="topMargin">
+          <number>16</number>
+         </property>
+         <property name="rightMargin">
+          <number>20</number>
+         </property>
+         <property name="bottomMargin">
+          <number>14</number>
+         </property>
+         <item>
+          <widget class="QLabel" name="bannerTitle">
+           <property name="text">
+            <string>Halo, Mahasiswa AMIKOM Surakarta</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="bannerText">
+           <property name="text">
+            <string>Selamat datang di SIAKAD AMIKOM  •  Kampus AMIKOM Surakarta</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="bannerText">
+           <property name="text">
+            <string>Selasa, 15 Desember 2026</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="metricsLayout">
+        <property name="spacing">
+         <number>22</number>
+        </property>
+        <item>
+         <widget class="QFrame" name="metric1">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>98</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QFrame#metric1 { background:white; border:1px solid #9825b5; border-radius:7px; }</string>
+          </property>
+          <layout class="QVBoxLayout" name="metric1Layout">
+           <property name="spacing">
+            <number>0</number>
+           </property>
+           <property name="leftMargin">
+            <number>17</number>
+           </property>
+           <property name="topMargin">
+            <number>10</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="m1c">
+             <property name="styleSheet">
+              <string notr="true">color:#66616a;font-size:12px;</string>
+             </property>
+             <property name="text">
+              <string>Total Mahasiswa</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="m1v">
+             <property name="styleSheet">
+              <string notr="true">color:#9825b5;font-size:30px;font-weight:700;</string>
+             </property>
+             <property name="text">
+              <string>8</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="m1h">
+             <property name="styleSheet">
+              <string notr="true">color:#8b8790;font-size:11px;</string>
+             </property>
+             <property name="text">
+              <string>Mahasiswa aktif</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="metric2">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>98</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QFrame#metric2 { background:white; border:1px solid #9825b5; border-radius:7px; }</string>
+          </property>
+          <layout class="QVBoxLayout" name="metric2Layout">
+           <property name="spacing">
+            <number>0</number>
+           </property>
+           <property name="leftMargin">
+            <number>17</number>
+           </property>
+           <property name="topMargin">
+            <number>10</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="m2c">
+             <property name="text">
+              <string>Mata Kuliah</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="m2v">
+             <property name="styleSheet">
+              <string notr="true">color:#9825b5;font-size:30px;font-weight:700;</string>
+             </property>
+             <property name="text">
+              <string>10</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="m2h">
+             <property name="text">
+              <string>Semester ini</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="metric3">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>98</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QFrame#metric3 { background:white; border:1px solid #9825b5; border-radius:7px; }</string>
+          </property>
+          <layout class="QVBoxLayout" name="metric3Layout">
+           <property name="spacing">
+            <number>0</number>
+           </property>
+           <property name="leftMargin">
+            <number>17</number>
+           </property>
+           <property name="topMargin">
+            <number>10</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="m3c">
+             <property name="text">
+              <string>KRS Diambil</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="m3v">
+             <property name="styleSheet">
+              <string notr="true">color:#9825b5;font-size:30px;font-weight:700;</string>
+             </property>
+             <property name="text">
+              <string>7</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="m3h">
+             <property name="text">
+              <string>Mata kuliah</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="metric4">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>98</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QFrame#metric4 { background:white; border:1px solid #9825b5; border-radius:7px; }</string>
+          </property>
+          <layout class="QVBoxLayout" name="metric4Layout">
+           <property name="spacing">
+            <number>0</number>
+           </property>
+           <property name="leftMargin">
+            <number>17</number>
+           </property>
+           <property name="topMargin">
+            <number>10</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="m4c">
+             <property name="text">
+              <string>Total SKS</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="m4v">
+             <property name="styleSheet">
+              <string notr="true">color:#9825b5;font-size:30px;font-weight:700;</string>
+             </property>
+             <property name="text">
+              <string>20</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="m4h">
+             <property name="text">
+              <string>dari maks. 24 SKS</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="lowerLayout">
+        <property name="spacing">
+         <number>22</number>
+        </property>
+        <item>
+         <widget class="QFrame" name="schedulePanel">
+          <property name="styleSheet">
+           <string notr="true">QFrame#schedulePanel { background:white; border:1px solid #9825b5; border-radius:7px; }</string>
+          </property>
+          <layout class="QVBoxLayout" name="scheduleLayout">
+           <property name="spacing">
+            <number>8</number>
+           </property>
+           <property name="leftMargin">
+            <number>22</number>
+           </property>
+           <property name="topMargin">
+            <number>16</number>
+           </property>
+           <property name="rightMargin">
+            <number>22</number>
+           </property>
+           <property name="bottomMargin">
+            <number>18</number>
+           </property>
+           <item>
+            <layout class="QHBoxLayout" name="scheduleHeading">
+             <item>
+              <widget class="QLabel" name="scheduleTitle">
+               <property name="styleSheet">
+                <string notr="true">font-size:16px;font-weight:700;</string>
+               </property>
+               <property name="text">
+                <string>Jadwal Kuliah Hari Selasa</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="headingSpacer">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>30</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QLabel" name="scheduleCount">
+               <property name="styleSheet">
+                <string notr="true">color:#792695;font-size:11px;font-weight:700;</string>
+               </property>
+               <property name="text">
+                <string>6 Jadwal (5 Utama + 1 Tetap Senin–Jumat)</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="daysLayout">
+             <item>
+              <widget class="QPushButton" name="dayMon">
+               <property name="styleSheet">
+                <string notr="true">QPushButton {background:white;border:1px solid #dedbe1;border-radius:17px;padding:7px 15px;color:#555;font-weight:600;} QPushButton:checked {background:#9825b5;color:white;border-color:#9825b5;}</string>
+               </property>
+               <property name="text">
+                <string>Senin</string>
+               </property>
+               <property name="checkable">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="dayTue">
+               <property name="styleSheet">
+                <string notr="true">QPushButton {background:white;border:1px solid #dedbe1;border-radius:17px;padding:7px 15px;color:#555;font-weight:600;} QPushButton:checked {background:#9825b5;color:white;border-color:#9825b5;}</string>
+               </property>
+               <property name="text">
+                <string>Selasa</string>
+               </property>
+               <property name="checkable">
+                <bool>true</bool>
+               </property>
+               <property name="checked">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="dayWed">
+               <property name="styleSheet">
+                <string notr="true">QPushButton {background:white;border:1px solid #dedbe1;border-radius:17px;padding:7px 15px;color:#555;font-weight:600;} QPushButton:checked {background:#9825b5;color:white;border-color:#9825b5;}</string>
+               </property>
+               <property name="text">
+                <string>Rabu</string>
+               </property>
+               <property name="checkable">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="dayThu">
+               <property name="styleSheet">
+                <string notr="true">QPushButton {background:white;border:1px solid #dedbe1;border-radius:17px;padding:7px 15px;color:#555;font-weight:600;} QPushButton:checked {background:#9825b5;color:white;border-color:#9825b5;}</string>
+               </property>
+               <property name="text">
+                <string>Kamis</string>
+               </property>
+               <property name="checkable">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="dayFri">
+               <property name="styleSheet">
+                <string notr="true">QPushButton {background:white;border:1px solid #dedbe1;border-radius:17px;padding:7px 15px;color:#555;font-weight:600;} QPushButton:checked {background:#9825b5;color:white;border-color:#9825b5;}</string>
+               </property>
+               <property name="text">
+                <string>Jumat</string>
+               </property>
+               <property name="checkable">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="daySat">
+               <property name="styleSheet">
+                <string notr="true">QPushButton {background:white;border:1px solid #dedbe1;border-radius:17px;padding:7px 15px;color:#555;font-weight:600;} QPushButton:checked {background:#9825b5;color:white;border-color:#9825b5;}</string>
+               </property>
+               <property name="text">
+                <string>Sabtu</string>
+               </property>
+               <property name="checkable">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="daySun">
+               <property name="styleSheet">
+                <string notr="true">QPushButton {background:white;border:1px solid #dedbe1;border-radius:17px;padding:7px 15px;color:#555;font-weight:600;} QPushButton:checked {background:#9825b5;color:white;border-color:#9825b5;}</string>
+               </property>
+               <property name="text">
+                <string>Minggu</string>
+               </property>
+               <property name="checkable">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QFrame" name="fixedRow">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>47</height>
+              </size>
+             </property>
+             <layout class="QHBoxLayout" name="fixedRowLayout">
+              <property name="leftMargin">
+               <number>13</number>
+              </property>
+              <property name="rightMargin">
+               <number>13</number>
+              </property>
+              <item>
+               <widget class="QLabel" name="fixedTime">
+                <property name="styleSheet">
+                 <string notr="true">color:#74228c;font-weight:700;</string>
+                </property>
+                <property name="text">
+                 <string>1. 07:00 - 07:25</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="fixedSpacer">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>20</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLabel" name="fixedDesc">
+                <property name="text">
+                 <string>Presensi &amp; Persiapan Kuliah Harian AMIKOM</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="fixedSpacer2">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>10</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLabel" name="fixedTag">
+                <property name="text">
+                 <string>Jadwal Tetap Senin–Jumat</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="row2">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>47</height>
+              </size>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QFrame#row2 {background:#faf9fb;border:1px solid #e4e1e7;border-radius:8px;}</string>
+             </property>
+             <layout class="QHBoxLayout" name="row2Layout">
+              <property name="leftMargin">
+               <number>13</number>
+              </property>
+              <item>
+               <widget class="QLabel" name="time2">
+                <property name="styleSheet">
+                 <string notr="true">color:#74228c;font-weight:700;</string>
+                </property>
+                <property name="text">
+                 <string>2. 07:30 - 09:10</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="s2">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>20</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLabel" name="desc2">
+                <property name="text">
+                 <string>Kuliah Jaringan Komputer</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="s2b">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>10</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLabel" name="tag2">
+                <property name="styleSheet">
+                 <string notr="true">background:#f2e3f6;color:#792695;border-radius:9px;padding:6px 12px;</string>
+                </property>
+                <property name="text">
+                 <string>Teori</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="row3">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>47</height>
+              </size>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QFrame#row3 {background:#faf9fb;border:1px solid #e4e1e7;border-radius:8px;}</string>
+             </property>
+             <layout class="QHBoxLayout" name="row3Layout">
+              <property name="leftMargin">
+               <number>13</number>
+              </property>
+              <item>
+               <widget class="QLabel" name="time3">
+                <property name="styleSheet">
+                 <string notr="true">color:#74228c;font-weight:700;</string>
+                </property>
+                <property name="text">
+                 <string>3. 09:30 - 11:10</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="s3">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>20</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLabel" name="desc3">
+                <property name="text">
+                 <string>Kuliah Sistem Operasi</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="s3b">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>10</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLabel" name="tag3">
+                <property name="styleSheet">
+                 <string notr="true">background:#f2e3f6;color:#792695;border-radius:9px;padding:6px 12px;</string>
+                </property>
+                <property name="text">
+                 <string>Teori</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="row4">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>47</height>
+              </size>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QFrame#row4 {background:#faf9fb;border:1px solid #e4e1e7;border-radius:8px;}</string>
+             </property>
+             <layout class="QHBoxLayout" name="row4Layout">
+              <property name="leftMargin">
+               <number>13</number>
+              </property>
+              <item>
+               <widget class="QLabel" name="time4">
+                <property name="styleSheet">
+                 <string notr="true">color:#74228c;font-weight:700;</string>
+                </property>
+                <property name="text">
+                 <string>4. 13:00 - 14:40</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="s4">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>20</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLabel" name="desc4">
+                <property name="text">
+                 <string>Praktikum Jaringan Komputer</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="s4b">
+                <property name="orientation">
+                 <enum>Qt::Horizontal</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>10</width>
+                  <height>20</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+              <item>
+               <widget class="QLabel" name="tag4">
+                <property name="styleSheet">
+                 <string notr="true">background:#f2e3f6;color:#792695;border-radius:9px;padding:6px 12px;</string>
+                </property>
+                <property name="text">
+                 <string>Praktikum</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="summaryPanel">
+          <property name="minimumSize">
+           <size>
+            <width>228</width>
+            <height>0</height>
+           </size>
+          </property>
+          <property name="maximumSize">
+           <size>
+            <width>250</width>
+            <height>16777215</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QFrame#summaryPanel {background:white;border:1px solid #9825b5;border-radius:7px;}</string>
+          </property>
+          <layout class="QVBoxLayout" name="summaryLayout">
+           <property name="spacing">
+            <number>8</number>
+           </property>
+           <property name="leftMargin">
+            <number>20</number>
+           </property>
+           <property name="topMargin">
+            <number>16</number>
+           </property>
+           <property name="rightMargin">
+            <number>20</number>
+           </property>
+           <property name="bottomMargin">
+            <number>14</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="summaryTitle">
+             <property name="styleSheet">
+              <string notr="true">font-size:16px;font-weight:700;</string>
+             </property>
+             <property name="text">
+              <string>Ringkasan KRS</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="summaryValue">
+             <property name="text">
+              <string>20 / 24 SKS</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QFrame" name="progressTrack">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>10</height>
+              </size>
+             </property>
+             <layout class="QHBoxLayout" name="progressLayout">
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <item>
+               <widget class="QFrame" name="progressFill">
+                <property name="minimumSize">
+                 <size>
+                  <width>0</width>
+                  <height>10</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>16777215</width>
+                  <height>10</height>
+                 </size>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background:#9825b5;border-radius:5px;</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <spacer name="summarySpacer">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>10</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QLabel" name="announcementTitle">
+             <property name="styleSheet">
+              <string notr="true">font-size:16px;font-weight:700;</string>
+             </property>
+             <property name="text">
+              <string>Pengumuman</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="notice1">
+             <property name="styleSheet">
+              <string notr="true">color:#55515a;</string>
+             </property>
+             <property name="text">
+              <string>• Batas akhir pengisian KRS:
+20 Desember 2026</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="notice2">
+             <property name="styleSheet">
+              <string notr="true">color:#55515a;</string>
+             </property>
+             <property name="text">
+              <string>• UAS Ganjil dimulai 5 Januari 2027</string>
+             </property>
+             <property name="wordWrap">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="notice3">
+             <property name="styleSheet">
+              <string notr="true">color:#55515a;</string>
+             </property>
+             <property name="text">
+              <string>• Pengumpulan laporan praktikum maks. hari Jumat</string>
+             </property>
+             <property name="wordWrap">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="notice4">
+             <property name="styleSheet">
+              <string notr="true">color:#55515a;</string>
+             </property>
+             <property name="text">
+              <string>• Libur Natal 25 Desember 2026</string>
+             </property>
+             <property name="wordWrap">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <spacer name="contentBottomSpacer">
+        <property name="orientation">
+         <enum>Qt::Vertical</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>20</width>
+          <height>1</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
