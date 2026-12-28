@@ -370,3 +370,19 @@ prodi = page.findChild(QtWidgets.QComboBox, "cmbProdi")
 Halaman: `dashboardPage`, `mahasiswaPage`, `matkulPage`, `krsPage`, `searchPage`, `reportPage`. Nama bersifat case-sensitive. Label menggunakan `setText()`, input QLineEdit menggunakan `text()`, QComboBox menggunakan `currentText()`.
 
 Dokumentasi ini bukan implementasi database. `main.py` saat ini menangani navigasi halaman.
+
+## Saran urutan pengerjaan backend
+
+| Urutan | Bagian | Perkiraan waktu |
+|---:|---|---|
+| 1 | Siapkan database dan relasi tabel | 1–2 jam |
+| 2 | CRUD mahasiswa | 1–2 jam |
+| 3 | CRUD mata kuliah | 1–2 jam |
+| 4 | KRS dan perhitungan SKS | 2–4 jam |
+| 5 | Pencarian | 30–60 menit |
+| 6 | Laporan dan cetak | 1–3 jam |
+| 7 | Testing dan perbaikan | 2–4 jam |
+
+Navigasi halaman sudah tersedia. KRS dan relasi database kemungkinan paling membutuhkan waktu. Dengan bantuan AI, target 1–3 hari untuk versi tugas kuliah cukup masuk akal, tergantung integrasi dan pengujian. Estimasi bukan jaminan.
+
+Kerjakan CRUD terlebih dahulu sebelum menghubungkan KRS, lalu uji pencarian dan laporan menggunakan data dari database.
