@@ -16,6 +16,10 @@ class UiPage(QtWidgets.QWidget):
         else:
             page = form
 
+        sidebar = page.findChild(QtWidgets.QFrame, "sidebar")
+        if sidebar is not None:
+            sidebar.hide()
+
         layout = QtWidgets.QVBoxLayout(self)
         layout.setContentsMargins(0, 0, 0, 0)
         scroll = QtWidgets.QScrollArea()
