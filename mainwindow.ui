@@ -23,9 +23,9 @@
       <item><spacer name="bottomSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item>
      </layout>
     </widget></item>
-    <item><widget class="QStackedWidget" name="pageStack"/></item>
+    <item><widget class="QStackedWidget" name="pageStack"><widget class="DashboardPage" name="dashboardPage"/><widget class="MahasiswaPage" name="mahasiswaPage"/><widget class="MatkulPage" name="matkulPage"/><widget class="KrsPage" name="krsPage"/><widget class="SearchPage" name="searchPage"/><widget class="ReportPage" name="reportPage"/></widget></item>
    </layout>
   </widget>
  </widget>
- <resources/><connections/>
+ <customwidgets><customwidget><class>DashboardPage</class><extends>QWidget</extends><header>pages</header><container>1</container></customwidget><customwidget><class>MahasiswaPage</class><extends>QWidget</extends><header>pages</header><container>1</container></customwidget><customwidget><class>MatkulPage</class><extends>QWidget</extends><header>pages</header><container>1</container></customwidget><customwidget><class>KrsPage</class><extends>QWidget</extends><header>pages</header><container>1</container></customwidget><customwidget><class>SearchPage</class><extends>QWidget</extends><header>pages</header><container>1</container></customwidget><customwidget><class>ReportPage</class><extends>QWidget</extends><header>pages</header><container>1</container></customwidget></customwidgets><resources/><connections/>
 </ui>
