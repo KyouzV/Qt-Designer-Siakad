@@ -44,6 +44,8 @@ class UiPage(QtWidgets.QWidget):
             page.move(-self.sidebar_width, 0)
             scroll.setWidget(viewport)
         else:
+            if self.filename == "krs_view.ui":
+                page.setMinimumSize(page.size())
             scroll.setWidget(page)
 
 
