@@ -108,7 +108,7 @@ class ReportPage(QtWidgets.QWidget):
         title.setStyleSheet("font-size:26px; font-weight:bold;")
         layout.addWidget(title)
         self.summary = QtWidgets.QLabel(
-            f"Total mata kuliah contoh: {len(COURSES)}\\n"
+            f"Total mata kuliah contoh: {len(COURSES)}\n"
             f"Total SKS: {sum(r[2] for r in COURSES)}"
         )
         layout.addWidget(self.summary)
