@@ -13,6 +13,7 @@ class MainWindow(QtWidgets.QMainWindow):
             ("TI101", "Pemrograman Dasar", "Teknologi Informasi", "Semester 1"),
             ("TI102", "Komputer Grafis", "Teknologi Informasi", "Semester 2"),
         ]
+        self.course_page = self.pageMataKuliah
         self.setup_courses()
         self.setup_krs()
         for button, page in {
@@ -27,7 +28,7 @@ class MainWindow(QtWidgets.QMainWindow):
         self.stackedPages.setCurrentWidget(self.pageDashboard)
 
     def setup_courses(self):
-        card = self.cardList
+        card = self.course_page.cardList
         for w in card.findChildren(QtWidgets.QWidget, options=QtCore.Qt.FindDirectChildrenOnly):
             if w.objectName() not in ("lblDaftar", "txtCari"):
                 w.hide()
@@ -39,11 +40,11 @@ class MainWindow(QtWidgets.QMainWindow):
         self.course_table.setSelectionBehavior(QtWidgets.QAbstractItemView.SelectRows)
         self.course_table.setEditTriggers(QtWidgets.QAbstractItemView.NoEditTriggers)
         self.course_table.cellClicked.connect(self.select_course)
-        self.txtCari.textChanged.connect(self.filter_courses)
-        self.btnSimpan.clicked.connect(self.add_course)
-        self.btnUpdate.clicked.connect(self.update_course)
-        self.btnHapus.clicked.connect(self.delete_course)
-        self.btnCetak.clicked.connect(self.print_notice)
+        self.course_page.txtCari.textChanged.connect(self.filter_courses)
+        self.course_page.btnSimpan.clicked.connect(self.add_course)
+        self.course_page.btnUpdate.clicked.connect(self.update_course)
+        self.course_page.btnHapus.clicked.connect(self.delete_course)
+        self.course_page.btnCetak.clicked.connect(self.print_notice)
         self.refresh_courses()
 
     def print_notice(self):
@@ -55,7 +56,7 @@ class MainWindow(QtWidgets.QMainWindow):
         for row, course in enumerate(self.courses):
             for col, value in enumerate(course):
                 t.setItem(row, col, QtWidgets.QTableWidgetItem(value))
-        self.filter_courses(self.txtCari.text())
+        self.filter_courses(self.course_page.txtCari.text())
         if hasattr(self, "tblMataKuliah"):
             self.refresh_catalog()
 
@@ -66,18 +67,18 @@ class MainWindow(QtWidgets.QMainWindow):
     def select_course(self, row, col):
         if 0 <= row < len(self.courses):
             code, name, prodi, semester = self.courses[row]
-            self.txtKodeMK.setText(code)
-            self.txtNamaMK.setText(name)
-            self.cmbProdi.setCurrentText(prodi)
-            self.cmbSemester.setCurrentText(semester)
+            self.course_page.txtKodeMK.setText(code)
+            self.course_page.txtNamaMK.setText(name)
+            self.course_page.cmbProdi.setCurrentText(prodi)
+            self.course_page.cmbSemester.setCurrentText(semester)
 
     def course_values(self):
-        return (self.txtKodeMK.text().strip(), self.txtNamaMK.text().strip(),
-                self.cmbProdi.currentText(), self.cmbSemester.currentText())
+        return (self.course_page.txtKodeMK.text().strip(), self.course_page.txtNamaMK.text().strip(),
+                self.course_page.cmbProdi.currentText(), self.course_page.cmbSemester.currentText())
 
     def valid_course(self, ignore=-1):
         code, name, prodi, semester = self.course_values()
-        if not code or not name or self.cmbProdi.currentIndex() == 0 or self.cmbSemester.currentIndex() == 0:
+        if not code or not name or self.course_page.cmbProdi.currentIndex() == 0 or self.course_page.cmbSemester.currentIndex() == 0:
             QtWidgets.QMessageBox.warning(self, "Validasi", "Lengkapi semua data mata kuliah.")
             return False
         if any(c[0] == code for i, c in enumerate(self.courses) if i != ignore):
@@ -89,8 +90,8 @@ class MainWindow(QtWidgets.QMainWindow):
         if self.valid_course():
             self.courses.append(self.course_values())
             self.refresh_courses()
-            self.txtKodeMK.clear()
-            self.txtNamaMK.clear()
+            self.course_page.txtKodeMK.clear()
+            self.course_page.txtNamaMK.clear()
 
     def update_course(self):
         row = self.course_table.currentRow()
