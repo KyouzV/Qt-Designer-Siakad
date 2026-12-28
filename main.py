@@ -13,7 +13,8 @@ class MainWindow(QtWidgets.QMainWindow):
             ("TI101", "Pemrograman Dasar", "Teknologi Informasi", "Semester 1"),
             ("TI102", "Komputer Grafis", "Teknologi Informasi", "Semester 2"),
         ]
-        self.course_page = self.pageMataKuliah
+        from types import SimpleNamespace
+        self.course_page = SimpleNamespace(**{name: self.pageMataKuliah.findChild(QtWidgets.QWidget, name) for name in ("cardList", "txtCari", "btnSimpan", "btnUpdate", "btnHapus", "btnCetak", "txtKodeMK", "txtNamaMK", "cmbProdi", "cmbSemester")})
         self.setup_courses()
         self.setup_krs()
         for button, page in {
